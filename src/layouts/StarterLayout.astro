@@ -1,0 +1,23 @@
+---
+import site from '../data/site.json';
+import { body, metadata, theme } from '../lib/render.mjs';
+import '../styles/site.css';
+
+const { page } = Astro.props;
+const meta = metadata(site, page);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{meta.title}</title>
+    <meta name="description" content={meta.description} />
+    <link rel="icon" href={site.logo.src} type="image/png" />
+    {meta.noindex && <meta name="robots" content="noindex" />}
+    {meta.canonical && <link rel="canonical" href={meta.canonical} />}
+  </head>
+  <body style={theme(site)}>
+    <Fragment set:html={body(site, page)} />
+  </body>
+</html>
