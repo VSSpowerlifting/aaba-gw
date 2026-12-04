@@ -1,0 +1,75 @@
+{
+  "id": "origin",
+  "name": "Asian American Business Association",
+  "shortName": "AABA",
+  "university": "The George Washington University",
+  "accent": "#98272d",
+  "ink": "#252c25",
+  "bg": "#fff8ef",
+  "surface": "#f0e1ce",
+  "logo": {
+    "src": "/images/aaba-logo.png",
+    "width": 800,
+    "height": 800
+  },
+  "readyToIndex": false,
+  "url": "",
+  "pages": [
+    {
+      "slug": "index",
+      "label": "Home",
+      "description": "The Asian American Business Association at the George Washington University.",
+      "showLogo": true,
+      "action": { "href": "about", "label": "About AABA" },
+      "sections": [
+        {
+          "kind": "gallery",
+          "title": "Explore AABA",
+          "items": [
+            { "title": "About", "href": "about" },
+            { "title": "Events", "href": "events" },
+            { "title": "Leadership", "href": "leadership" }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Membership",
+        "action": { "href": "join", "label": "How to join" }
+      }
+    },
+    {
+      "slug": "about",
+      "label": "About",
+      "title": "About AABA",
+      "description": "AABA is the Asian American Business Association at the George Washington University in Washington, D.C.",
+      "lead": "We are the Asian American Business Association at the George Washington University in Washington, D.C.",
+      "showLogo": true,
+      "action": { "href": "join", "label": "How to join" }
+    },
+    {
+      "slug": "events",
+      "label": "Events",
+      "title": "Events",
+      "description": "Upcoming events from the Asian American Business Association at the George Washington University.",
+      "empty": "No upcoming events are listed.",
+      "sections": []
+    },
+    {
+      "slug": "leadership",
+      "label": "Leadership",
+      "title": "Leadership",
+      "description": "Leadership of the Asian American Business Association at the George Washington University.",
+      "empty": "The leadership roster is pending publication.",
+      "sections": []
+    },
+    {
+      "slug": "join",
+      "label": "Join",
+      "title": "Join AABA",
+      "description": "Membership information for the Asian American Business Association at the George Washington University.",
+      "empty": "Membership details are pending publication.",
+      "action": null,
+      "sections": []
+    }
+  ]
+}

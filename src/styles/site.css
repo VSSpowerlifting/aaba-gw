@@ -1,0 +1,196 @@
+/* Shared engineering, distinct visual directions. No remote assets. */
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}a:focus-visible{outline:3px solid currentColor;outline-offset:5px}.site{min-height:100vh;background:var(--bg);color:var(--ink)}.wrap{width:min(100% - 64px,1320px);margin-inline:auto}.notice{text-align:center;padding:7px 12px;font-size:.72rem;border-bottom:1px solid currentColor;opacity:.85}.skip{position:absolute;left:1rem;top:-10rem;padding:1rem;background:var(--ink);color:var(--bg);z-index:20}.skip:focus{top:1rem}.header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:22px;border-bottom:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}.wordmark{font-size:clamp(1.35rem,3vw,2.3rem);font-weight:850;line-height:1;letter-spacing:-.06em;text-decoration:none;white-space:nowrap}.wordmark span{color:var(--accent)}nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;padding:0;margin:0}nav a{font-size:.85rem;text-decoration:none;padding-block:5px}nav a:hover,nav a[aria-current]{text-decoration:underline;text-underline-offset:5px}.hero{min-height:560px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:42px;padding-block:68px}.hero-copy{position:relative;z-index:1}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-weight:700;font-size:.72rem;margin:0 0 16px}h1,h2,h3,p{overflow-wrap:anywhere}h1,h2,h3{line-height:1.03;letter-spacing:-.055em;margin:0 0 20px}h1{font-size:clamp(3rem,7vw,7.5rem);font-weight:780}h2{font-size:clamp(2rem,4vw,4rem)}h3{font-size:clamp(1.3rem,2.5vw,2rem)}.lead{font-size:clamp(1rem,1.8vw,1.27rem);max-width:45ch;margin:0 0 30px}.button{display:inline-flex;gap:24px;align-items:center;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:750;padding:14px 21px;border:1px solid var(--ink);transition:transform .2s ease}.button:hover{transform:translateY(-3px)}.art{min-width:0;aspect-ratio:3/2;background:var(--surface);color:var(--accent);position:relative;overflow:hidden}.art svg{display:block;width:100%;height:100%;transition:transform .6s ease}.art:hover svg{transform:scale(1.035)}.art-label{position:absolute;bottom:12px;left:12px;background:var(--bg);color:var(--ink);padding:6px 10px;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase}.section{padding-block:64px;border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent)}.section-heading{margin-bottom:28px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{display:flex;flex-direction:column;background:var(--surface);padding:28px;min-height:240px}.number{font-size:.77rem;letter-spacing:.15em;margin-bottom:28px}.card h3 a{text-decoration:none}.card p{margin-top:0;max-width:45ch}.more{margin-top:auto;font-weight:700;text-underline-offset:4px}.cta{margin-block:32px 70px;padding:44px;background:var(--surface)}.cta .button{margin-top:8px}.footer{padding-block:26px;display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between;border-top:1px solid currentColor}.footer p{margin:0}.inner .hero{min-height:380px}.inner h1{font-size:clamp(3rem,6vw,6rem)}
+/* Summit: immersive landscape. */.design-summit.home .hero{position:relative;min-height:680px;align-items:end;grid-template-columns:1fr;padding:50px;isolation:isolate}.design-summit.home .art{position:absolute;inset:0;aspect-ratio:auto;z-index:-2}.design-summit.home .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#142b29ee 0%,#142b29aa 48%,transparent 100%);z-index:-1}.design-summit .hero-copy{max-width:730px}.design-summit .button,.design-atlas .button,.design-pulse .button{background:var(--accent);color:var(--bg);border-color:var(--accent)}.design-summit .cards{grid-template-columns:2fr 1fr 1fr}.design-summit .card:first-child{grid-row:span 2}.design-summit .art-label{right:12px;left:auto}
+/* Forge: industrial oversized type and sharp borders. */.design-forge h1,.design-forge h2{text-transform:uppercase;font-stretch:condensed;letter-spacing:-.07em}.design-forge .hero{grid-template-columns:1.1fr .9fr}.design-forge .button{background:var(--accent);color:#191b1b;border-color:var(--accent)}.design-forge .card{border-left:5px solid var(--accent)}.design-forge .number{color:var(--accent)}.design-forge .section-heading{display:grid;grid-template-columns:1fr 2fr}
+/* Haven: airy serif and framed architectural art. */.design-haven h1,.design-haven h2,.design-haven h3,.design-haven .wordmark{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-haven.home .hero{grid-template-columns:1fr;gap:24px;text-align:center;padding-top:80px}.design-haven .lead{margin-inline:auto}.design-haven.home .art{aspect-ratio:21/8;border:16px solid var(--surface)}.design-haven .cards{grid-template-columns:1fr 1fr}.design-haven .card{min-height:180px;border-bottom:1px solid var(--accent);background:transparent}.design-haven .button{border-radius:50px}
+/* Mono: typographic poster. */.design-mono .wordmark{font-size:2.5rem;text-transform:lowercase}.design-mono h1{font-size:clamp(4rem,10vw,10rem);line-height:.89}.design-mono .hero{grid-template-columns:1.3fr .7fr;gap:8px}.design-mono .art{aspect-ratio:1}.design-mono .cards{gap:0;grid-template-columns:1fr 1fr}.design-mono .card{background:transparent;border:1px solid var(--ink)}.design-mono .card:hover{background:var(--accent)}.design-mono .button{background:var(--accent);color:#181818}
+/* Pulse: product dashboard and bento grid. */.design-pulse.home .hero{text-align:center;grid-template-columns:1fr;gap:30px;min-height:0}.design-pulse .hero-copy{max-width:780px;margin:auto}.design-pulse .lead{margin-inline:auto}.design-pulse .art{width:min(100%,960px);margin:auto;aspect-ratio:2.25;border-radius:24px;border:1px solid #655c91}.design-pulse .card{border-radius:20px;border:1px solid #655c91}.design-pulse .card:first-child{grid-column:span 2}.design-pulse .button{border-radius:50px}.design-pulse .cta{border-radius:24px;text-align:center}
+/* Ember: warm, classic restaurant editorial. */.design-ember h1,.design-ember h2,.design-ember h3,.design-ember .wordmark{font-family:Georgia,serif;font-weight:400}.design-ember .header{justify-content:center;flex-wrap:wrap}.design-ember .hero{grid-template-columns:.85fr 1.15fr}.design-ember .art{border-radius:50% 50% 6px 6px;aspect-ratio:1}.design-ember .cards{grid-template-columns:1fr 1fr;gap:0}.design-ember .card{background:transparent;border-bottom:1px solid var(--accent);min-height:175px}.design-ember .button{background:var(--accent);color:#fff7e8;border-color:var(--accent)}
+/* Terrain: architectural grid and exposed rules. */.design-terrain h1,.design-terrain h2{font-weight:500;letter-spacing:-.07em}.design-terrain .hero{grid-template-columns:.7fr 1.3fr;align-items:end}.design-terrain .art{aspect-ratio:1.2}.design-terrain .card{border-top:2px solid var(--ink);background:transparent;padding-inline:0}.design-terrain .cards{gap:32px}.design-terrain .section-heading{display:flex;justify-content:space-between;align-items:baseline}.design-terrain .button{background:transparent;color:var(--ink)}
+/* Stillwater: soft organic layout. */.design-stillwater h1,.design-stillwater h2,.design-stillwater h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em}.design-stillwater .hero{grid-template-columns:1fr 1fr;gap:80px}.design-stillwater .art{aspect-ratio:1;border-radius:50% 50% 45% 45%}.design-stillwater .card{border-radius:30px;min-height:220px}.design-stillwater .button{border-radius:50px;background:var(--accent);color:#fff;border-color:var(--accent)}.design-stillwater .cta{border-radius:30px}
+/* Atlas: expedition magazine. */.design-atlas.home .hero{grid-template-columns:1.1fr .9fr;min-height:620px}.design-atlas h1,.design-atlas h2{font-family:Georgia,serif;font-weight:400}.design-atlas .art{aspect-ratio:1}.design-atlas .cards{grid-template-columns:2fr 1fr 1fr}.design-atlas .card:first-child{grid-column:span 2}.design-atlas .card{border-top:3px solid var(--accent)}.design-atlas .number{color:var(--accent)}
+/* Ledger: professional compact clarity. */.design-ledger .hero{grid-template-columns:1.05fr .95fr;min-height:480px}.design-ledger h1{font-size:clamp(3rem,6vw,6rem)}.design-ledger .art{border-radius:12px}.design-ledger .card{background:transparent;border:1px solid #b9c8bd;border-radius:8px}.design-ledger .number{color:var(--accent)}.design-ledger .button{background:var(--accent);color:white;border-color:var(--accent);border-radius:5px}
+@media(max-width:900px){.header{align-items:flex-start;flex-direction:column}.hero{min-height:0!important;gap:25px!important}.site .hero,.site.home .hero{grid-template-columns:1fr}.site .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.design-summit.home .hero{min-height:520px!important;padding:30px}.design-haven.home .art,.design-pulse .art{aspect-ratio:3/2}.design-mono .art,.design-stillwater .art,.design-ember .art,.design-atlas .art{aspect-ratio:3/2}.design-forge .section-heading{display:block}}
+@media(max-width:540px){.wrap{width:calc(100% - 32px)}.hero,.section{padding-block:36px}.site .cards{grid-template-columns:1fr}.site .card:first-child{grid-column:auto;grid-row:auto}.site .card{min-height:0}.header{gap:14px;padding-block:16px}nav ul{gap:7px 14px}nav a{font-size:.82rem}.site h1{font-size:clamp(2.5rem,13vw,4.5rem)}.design-summit.home .hero{min-height:500px!important;padding:20px}.cta{padding:24px}.footer{align-items:flex-start;flex-direction:column}.design-terrain .section-heading{display:block}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Nine content-specific compositions, independent of brand direction. */
+.feature-heading{max-width:68ch;margin-bottom:38px}.feature-heading h2{max-width:20ch}.feature-heading p:last-child{font-size:1.1rem;max-width:52ch}.feature-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.feature-item{padding:26px;background:var(--surface);min-width:0}.feature-item h3{margin:16px 0 10px}.feature-item p{margin:0 0 20px}.feature-index{font-size:.75rem;font-weight:700;letter-spacing:.13em}.feature-gallery .feature-item{background:transparent;padding:0}.feature-gallery .feature-art .art{aspect-ratio:4/3}.feature-gallery .art-label{display:none}.feature-gallery .feature-item:nth-child(2) .art svg{transform:scale(1.35) translateX(8%)}.feature-gallery .feature-item:nth-child(3) .art svg{transform:scale(1.4) translateX(-8%)}.feature-gallery .feature-index{display:block;margin-bottom:10px}.feature-steps .feature-items,.feature-itinerary .feature-items,.feature-checklist .feature-items,.feature-menu .feature-items,.feature-schedule .feature-items{grid-template-columns:1fr;gap:0}.feature-steps .feature-item,.feature-itinerary .feature-item,.feature-checklist .feature-item,.feature-menu .feature-item,.feature-schedule .feature-item{display:grid;grid-template-columns:60px minmax(120px,1fr) minmax(0,2fr);align-items:start;gap:20px;padding:24px 0;background:transparent;border-top:1px solid currentColor}.feature-steps .feature-item h3,.feature-itinerary .feature-item h3,.feature-checklist .feature-item h3,.feature-menu .feature-item h3,.feature-schedule .feature-item h3{margin:0}.feature-steps .feature-item p,.feature-itinerary .feature-item p,.feature-checklist .feature-item p,.feature-menu .feature-item p,.feature-schedule .feature-item p{margin:0}.feature-item .more{width:fit-content}.feature-steps .more,.feature-itinerary .more,.feature-checklist .more,.feature-menu .more,.feature-schedule .more{grid-column:3}.feature-bento .feature-items{grid-template-columns:2fr 1fr;gap:14px}.feature-bento .feature-item:first-child{grid-row:span 2;padding:42px}.feature-bento .feature-item{border-radius:14px}.feature-comparison .feature-item{border:1px solid currentColor}.feature-comparison .feature-item:nth-child(2){border-width:2px}.feature-editorial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:36px}.feature-editorial .feature-items{grid-template-columns:1fr;gap:0}.feature-editorial .feature-item{padding:20px 0;background:transparent;border-top:1px solid currentColor}.feature-editorial .feature-item h3{margin-top:8px}.design-ember .feature-menu .feature-item h3{font-family:Georgia,serif}.design-mono .feature-gallery .feature-art{border:1px solid var(--ink)}.design-stillwater .feature-schedule .feature-item{border-radius:0}
+@media(max-width:760px){.feature-items,.feature-bento .feature-items,.feature-editorial{grid-template-columns:1fr}.feature-bento .feature-item:first-child{grid-row:auto;padding:26px}.feature-gallery .feature-art .art{aspect-ratio:16/9}.feature-steps .feature-item,.feature-itinerary .feature-item,.feature-checklist .feature-item,.feature-menu .feature-item,.feature-schedule .feature-item{grid-template-columns:36px 1fr;gap:8px 16px}.feature-steps .feature-item p,.feature-itinerary .feature-item p,.feature-checklist .feature-item p,.feature-menu .feature-item p,.feature-schedule .feature-item p,.feature-item .more{grid-column:2}}
+
+/* Counsel — Quiet authority */
+.design-counsel h1,.design-counsel h2,.design-counsel h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-counsel .hero{grid-template-columns:1.08fr .92fr;gap:34px}.design-counsel .cards{grid-template-columns:1fr 1fr;gap:0}.design-counsel .card{border-top:1px solid currentColor;background:transparent;min-height:170px}.design-counsel .header{border-bottom-width:2px}.design-counsel .button{border-radius:0}
+
+/* Origin — Human storytelling */
+.design-origin h1,.design-origin h2,.design-origin h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-origin.home .hero{position:relative;isolation:isolate;min-height:610px;grid-template-columns:1fr;align-items:end;padding:46px;overflow:hidden}.design-origin.home .art{position:absolute;inset:0;aspect-ratio:auto;z-index:-2}.design-origin .hero-copy{max-width:680px}.design-origin .cards{grid-template-columns:1fr 1fr;gap:18px}.design-origin .card:first-child{grid-column:span 2;min-height:220px}.design-origin .card{border:1px solid color-mix(in srgb,var(--ink) 28%,transparent)}.design-origin .art{border-radius:20px}.design-origin .button{border-radius:50px}
+
+/* Dispatch — Independent newsroom */
+.design-dispatch h1,.design-dispatch h2,.design-dispatch h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-dispatch.home .hero{grid-template-columns:1fr;text-align:center;gap:24px;min-height:0}.design-dispatch .hero-copy{max-width:880px;margin:auto}.design-dispatch .lead{margin-inline:auto}.design-dispatch.home .art{aspect-ratio:2.6;max-width:1100px;width:100%;margin:auto}.design-dispatch .cards{grid-template-columns:1fr 1fr;gap:0}.design-dispatch .card{border-top:1px solid currentColor;background:transparent;min-height:170px}.design-dispatch .wordmark{font-weight:500;font-family:Georgia,serif}.design-dispatch .art{border:10px solid var(--surface)}
+
+/* Framework — Technical precision */
+.design-framework h1,.design-framework h2,.design-framework h3{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:650;letter-spacing:-.075em}.design-framework.home .hero{grid-template-columns:1.2fr .8fr}.design-framework.home .hero-copy{grid-column:2;grid-row:1}.design-framework.home .art{grid-column:1;grid-row:1}.design-framework .cards{grid-template-columns:2fr 1fr 1fr}.design-framework .card:first-child{grid-column:span 2}.design-framework .card{border-radius:8px}.design-framework .art{border:1px solid currentColor}.design-framework .button{border-radius:6px}
+
+/* Wildline — Expedition catalog */
+.design-wildline h1,.design-wildline h2,.design-wildline h3{font-weight:850;letter-spacing:-.06em}.design-wildline.home .hero{position:relative;isolation:isolate;min-height:610px;grid-template-columns:1fr;align-items:end;padding:46px;overflow:hidden}.design-wildline.home .art{position:absolute;inset:0;aspect-ratio:auto;z-index:-2}.design-wildline.home .hero:after{position:absolute;inset:0;content:"";z-index:-1;background:linear-gradient(90deg,var(--bg) 3%,color-mix(in srgb,var(--bg) 88%,transparent) 42%,transparent 100%)}.design-wildline .hero-copy{max-width:680px}.design-wildline .cards{grid-template-columns:1fr 1fr;gap:18px}.design-wildline .card:first-child{grid-column:span 2;min-height:220px}.design-wildline .card{border:1px solid color-mix(in srgb,var(--ink) 28%,transparent)}.design-wildline .section-heading{border-left:4px solid var(--accent);padding-left:20px}.design-wildline .art-label{right:12px;left:auto}
+
+/* Aperture — Gallery-first monochrome */
+.design-aperture h1,.design-aperture h2,.design-aperture h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-aperture.home .hero{grid-template-columns:1fr;text-align:center;gap:24px;min-height:0}.design-aperture .hero-copy{max-width:880px;margin:auto}.design-aperture .lead{margin-inline:auto}.design-aperture.home .art{aspect-ratio:2.6;max-width:1100px;width:100%;margin:auto}.design-aperture .cards{grid-template-columns:1fr 1fr;gap:18px}.design-aperture .card:first-child{grid-column:span 2;min-height:220px}.design-aperture .card{border:1px solid color-mix(in srgb,var(--ink) 28%,transparent)}.design-aperture .header{border-bottom-width:2px}.design-aperture .button{border-radius:0}
+
+/* Motion — Cinematic studio */
+.design-motion h1,.design-motion h2,.design-motion h3{font-weight:780;letter-spacing:-.06em}.design-motion.home .hero{position:relative;isolation:isolate;min-height:610px;grid-template-columns:1fr;align-items:end;padding:46px;overflow:hidden}.design-motion.home .art{position:absolute;inset:0;aspect-ratio:auto;z-index:-2}.design-motion.home .hero:after{position:absolute;inset:0;content:"";z-index:-1;background:linear-gradient(90deg,var(--bg) 3%,color-mix(in srgb,var(--bg) 88%,transparent) 42%,transparent 100%)}.design-motion .hero-copy{max-width:680px}.design-motion .cards{grid-template-columns:1fr 1fr;gap:18px}.design-motion .card:first-child{grid-column:span 2;min-height:220px}.design-motion .card{border:1px solid color-mix(in srgb,var(--ink) 28%,transparent)}.design-motion .art{border-radius:20px}.design-motion .button{border-radius:50px}
+
+/* Canvas — Gallery minimalism */
+.design-canvas h1,.design-canvas h2,.design-canvas h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-canvas.home .hero{grid-template-columns:1.2fr .8fr}.design-canvas.home .hero-copy{grid-column:2;grid-row:1}.design-canvas.home .art{grid-column:1;grid-row:1}.design-canvas .cards{grid-template-columns:1fr 1fr;gap:18px}.design-canvas .card:first-child{grid-column:span 2;min-height:220px}.design-canvas .card{border:1px solid color-mix(in srgb,var(--ink) 28%,transparent)}.design-canvas .wordmark{font-weight:500;font-family:Georgia,serif}.design-canvas .art{border:10px solid var(--surface)}
+
+/* Sanctuary — Quiet resort luxury */
+.design-sanctuary h1,.design-sanctuary h2,.design-sanctuary h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-sanctuary.home .hero{position:relative;isolation:isolate;min-height:610px;grid-template-columns:1fr;align-items:end;padding:46px;overflow:hidden}.design-sanctuary.home .art{position:absolute;inset:0;aspect-ratio:auto;z-index:-2}.design-sanctuary.home .hero:after{position:absolute;inset:0;content:"";z-index:-1;background:linear-gradient(90deg,var(--bg) 3%,color-mix(in srgb,var(--bg) 88%,transparent) 42%,transparent 100%)}.design-sanctuary .hero-copy{max-width:680px}.design-sanctuary .cards{grid-template-columns:1fr 1fr;gap:0}.design-sanctuary .card{border-top:1px solid currentColor;background:transparent;min-height:170px}.design-sanctuary .art{border:1px solid currentColor}.design-sanctuary .button{border-radius:6px}
+
+/* Form — Athletic typography */
+.design-form h1,.design-form h2,.design-form h3{font-weight:780;letter-spacing:-.06em}.design-form .hero{grid-template-columns:1.08fr .92fr;gap:34px}.design-form .cards{grid-template-columns:2fr 1fr 1fr}.design-form .card:first-child{grid-column:span 2}.design-form .card{border-radius:8px}.design-form .section-heading{border-left:4px solid var(--accent);padding-left:20px}.design-form .art-label{right:12px;left:auto}
+
+/* Bloom — Fashion editorial */
+.design-bloom h1,.design-bloom h2,.design-bloom h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-bloom.home .hero{grid-template-columns:1fr;text-align:center;gap:24px;min-height:0}.design-bloom .hero-copy{max-width:880px;margin:auto}.design-bloom .lead{margin-inline:auto}.design-bloom.home .art{aspect-ratio:2.6;max-width:1100px;width:100%;margin:auto}.design-bloom .cards{grid-template-columns:1fr 1fr;gap:18px}.design-bloom .card:first-child{grid-column:span 2;min-height:220px}.design-bloom .card{border:1px solid color-mix(in srgb,var(--ink) 28%,transparent)}.design-bloom .header{border-bottom-width:2px}.design-bloom .button{border-radius:0}
+
+/* Remedy — Accessible clinical */
+.design-remedy h1,.design-remedy h2,.design-remedy h3{font-weight:700;letter-spacing:-.06em}.design-remedy .hero{grid-template-columns:1.08fr .92fr;gap:76px}.design-remedy .cards{grid-template-columns:1fr 1fr;gap:0}.design-remedy .card{border-top:1px solid currentColor;background:transparent;min-height:170px}.design-remedy .art{border-radius:20px}.design-remedy .button{border-radius:50px}
+
+/* Civic — Public information grid */
+.design-civic h1,.design-civic h2,.design-civic h3{font-weight:780;letter-spacing:-.06em}.design-civic.home .hero{grid-template-columns:1fr;text-align:center;gap:24px;min-height:0}.design-civic .hero-copy{max-width:880px;margin:auto}.design-civic .lead{margin-inline:auto}.design-civic.home .art{aspect-ratio:2.6;max-width:1100px;width:100%;margin:auto}.design-civic .cards{grid-template-columns:1fr 1fr;gap:0}.design-civic .card{border-top:1px solid currentColor;background:transparent;min-height:170px}.design-civic .wordmark{font-weight:500;font-family:Georgia,serif}.design-civic .art{border:10px solid var(--surface)}
+
+/* Horizon — Contemporary campus */
+.design-horizon h1,.design-horizon h2,.design-horizon h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-horizon.home .hero{grid-template-columns:1.2fr .8fr}.design-horizon.home .hero-copy{grid-column:2;grid-row:1}.design-horizon.home .art{grid-column:1;grid-row:1}.design-horizon .cards{grid-template-columns:2fr 1fr 1fr}.design-horizon .card:first-child{grid-column:span 2}.design-horizon .card{border-radius:18px}.design-horizon .art{border:1px solid currentColor}.design-horizon .button{border-radius:6px}
+
+/* Supply — Modular commerce */
+.design-supply h1,.design-supply h2,.design-supply h3{font-weight:700;letter-spacing:-.06em}.design-supply.home .hero{grid-template-columns:1.2fr .8fr}.design-supply.home .hero-copy{grid-column:2;grid-row:1}.design-supply.home .art{grid-column:1;grid-row:1}.design-supply .cards{grid-template-columns:2fr 1fr 1fr}.design-supply .card:first-child{grid-column:span 2}.design-supply .card{border-radius:28px}.design-supply .section-heading{border-left:4px solid var(--accent);padding-left:20px}.design-supply .art-label{right:12px;left:auto}
+
+/* Harvest — Natural farm editorial */
+.design-harvest h1,.design-harvest h2,.design-harvest h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-harvest.home .hero{position:relative;isolation:isolate;min-height:610px;grid-template-columns:1fr;align-items:end;padding:46px;overflow:hidden}.design-harvest.home .art{position:absolute;inset:0;aspect-ratio:auto;z-index:-2}.design-harvest.home .hero:after{position:absolute;inset:0;content:"";z-index:-1;background:linear-gradient(90deg,var(--bg) 3%,color-mix(in srgb,var(--bg) 88%,transparent) 42%,transparent 100%)}.design-harvest .hero-copy{max-width:680px}.design-harvest .cards{grid-template-columns:1fr 1fr;gap:0}.design-harvest .card{border-top:1px solid currentColor;background:transparent;min-height:170px}.design-harvest .header{border-bottom-width:2px}.design-harvest .button{border-radius:0}
+
+/* Current — River field guide */
+.design-current h1,.design-current h2,.design-current h3{font-weight:850;letter-spacing:-.06em}.design-current.home .hero{position:relative;isolation:isolate;min-height:610px;grid-template-columns:1fr;align-items:end;padding:46px;overflow:hidden}.design-current.home .art{position:absolute;inset:0;aspect-ratio:auto;z-index:-2}.design-current.home .hero:after{position:absolute;inset:0;content:"";z-index:-1;background:linear-gradient(90deg,var(--bg) 3%,color-mix(in srgb,var(--bg) 88%,transparent) 42%,transparent 100%)}.design-current .hero-copy{max-width:680px}.design-current .cards{grid-template-columns:1fr 1fr;gap:0}.design-current .card{border-top:1px solid currentColor;background:transparent;min-height:170px}.design-current .art{border-radius:20px}.design-current .button{border-radius:50px}
+
+/* Estate — Architectural luxury */
+.design-estate h1,.design-estate h2,.design-estate h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}.design-estate.home .hero{grid-template-columns:1.2fr .8fr}.design-estate.home .hero-copy{grid-column:2;grid-row:1}.design-estate.home .art{grid-column:1;grid-row:1}.design-estate .cards{grid-template-columns:1fr 1fr;gap:18px}.design-estate .card:first-child{grid-column:span 2;min-height:220px}.design-estate .card{border:1px solid color-mix(in srgb,var(--ink) 28%,transparent)}.design-estate .wordmark{font-weight:500;font-family:Georgia,serif}.design-estate .art{border:10px solid var(--surface)}
+
+/* Signal — Future minimalism */
+.design-signal h1,.design-signal h2,.design-signal h3{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:650;letter-spacing:-.075em}.design-signal.home .hero{grid-template-columns:1fr;text-align:center;gap:24px;min-height:0}.design-signal .hero-copy{max-width:880px;margin:auto}.design-signal .lead{margin-inline:auto}.design-signal.home .art{aspect-ratio:2.6;max-width:1100px;width:100%;margin:auto}.design-signal .cards{grid-template-columns:2fr 1fr 1fr}.design-signal .card:first-child{grid-column:span 2}.design-signal .card{border-radius:8px}.design-signal .art{border:1px solid currentColor}.design-signal .button{border-radius:6px}
+
+/* Essential — Refined simplicity */
+.design-essential h1,.design-essential h2,.design-essential h3{font-weight:850;letter-spacing:-.06em}.design-essential.home .hero{grid-template-columns:1fr;text-align:center;gap:24px;min-height:0}.design-essential .hero-copy{max-width:880px;margin:auto}.design-essential .lead{margin-inline:auto}.design-essential.home .art{aspect-ratio:2.6;max-width:1100px;width:100%;margin:auto}.design-essential .cards{grid-template-columns:1fr 1fr;gap:0}.design-essential .card{border-top:1px solid currentColor;background:transparent;min-height:170px}.design-essential .section-heading{border-left:4px solid var(--accent);padding-left:20px}.design-essential .art-label{right:12px;left:auto}
+@media(max-width:900px){.design-counsel.home .hero,.design-origin.home .hero,.design-dispatch.home .hero,.design-framework.home .hero,.design-wildline.home .hero,.design-aperture.home .hero,.design-motion.home .hero,.design-canvas.home .hero,.design-sanctuary.home .hero,.design-form.home .hero,.design-bloom.home .hero,.design-remedy.home .hero,.design-civic.home .hero,.design-horizon.home .hero,.design-supply.home .hero,.design-harvest.home .hero,.design-current.home .hero,.design-estate.home .hero,.design-signal.home .hero,.design-essential.home .hero{grid-template-columns:1fr;gap:25px;min-height:0}.design-origin.home .hero,.design-wildline.home .hero,.design-motion.home .hero,.design-sanctuary.home .hero,.design-harvest.home .hero,.design-current.home .hero{min-height:520px!important;padding:26px}.design-framework.home .hero-copy,.design-canvas.home .hero-copy,.design-horizon.home .hero-copy,.design-supply.home .hero-copy,.design-estate.home .hero-copy{grid-column:1;grid-row:auto}.design-framework.home .art,.design-canvas.home .art,.design-horizon.home .art,.design-supply.home .art,.design-estate.home .art{grid-column:1;grid-row:auto}.design-counsel .cards,.design-origin .cards,.design-dispatch .cards,.design-framework .cards,.design-wildline .cards,.design-aperture .cards,.design-motion .cards,.design-canvas .cards,.design-sanctuary .cards,.design-form .cards,.design-bloom .cards,.design-remedy .cards,.design-civic .cards,.design-horizon .cards,.design-supply .cards,.design-harvest .cards,.design-current .cards,.design-estate .cards,.design-signal .cards,.design-essential .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.design-counsel .cards,.design-origin .cards,.design-dispatch .cards,.design-framework .cards,.design-wildline .cards,.design-aperture .cards,.design-motion .cards,.design-canvas .cards,.design-sanctuary .cards,.design-form .cards,.design-bloom .cards,.design-remedy .cards,.design-civic .cards,.design-horizon .cards,.design-supply .cards,.design-harvest .cards,.design-current .cards,.design-estate .cards,.design-signal .cards,.design-essential .cards{grid-template-columns:1fr}.design-counsel .card:first-child,.design-origin .card:first-child,.design-dispatch .card:first-child,.design-framework .card:first-child,.design-wildline .card:first-child,.design-aperture .card:first-child,.design-motion .card:first-child,.design-canvas .card:first-child,.design-sanctuary .card:first-child,.design-form .card:first-child,.design-bloom .card:first-child,.design-remedy .card:first-child,.design-civic .card:first-child,.design-horizon .card:first-child,.design-supply .card:first-child,.design-harvest .card:first-child,.design-current .card:first-child,.design-estate .card:first-child,.design-signal .card:first-child,.design-essential .card:first-child{grid-column:auto;grid-row:auto}.design-counsel .card,.design-origin .card,.design-dispatch .card,.design-framework .card,.design-wildline .card,.design-aperture .card,.design-motion .card,.design-canvas .card,.design-sanctuary .card,.design-form .card,.design-bloom .card,.design-remedy .card,.design-civic .card,.design-horizon .card,.design-supply .card,.design-harvest .card,.design-current .card,.design-estate .card,.design-signal .card,.design-essential .card{min-height:0}.design-dispatch.home .art,.design-aperture.home .art,.design-bloom.home .art,.design-civic.home .art,.design-signal.home .art,.design-essential.home .art{aspect-ratio:3/2}}
+
+/* Origin adaptations for AABA's logo and optional editorial photography. */
+.design-origin .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.design-origin .brand-logo {
+  display: block;
+  width: 40px;
+  height: 40px;
+}
+.design-origin .button {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.design-origin .button:focus-visible {
+  outline-color: var(--ink);
+}
+.design-origin.home .hero {
+  background: var(--surface);
+  border-radius: 20px;
+}
+.design-origin.home .hero-art {
+  inset: 0 0 0 auto;
+  width: 42%;
+  border-radius: 0;
+}
+.design-origin.home .has-art .hero-copy {
+  max-width: min(700px, 59%);
+}
+.design-origin.home .hero h1 {
+  font-size: clamp(3.125rem, 7.25vw, 7.75rem);
+}
+.design-origin.home .hero .eyebrow {
+  font-size: .8rem;
+  letter-spacing: .1em;
+  text-wrap: balance;
+}
+.design-origin .hero-art--brand {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  background: var(--accent);
+}
+.design-origin .hero-logo {
+  display: block;
+  width: min(90%, 540px);
+  height: 100%;
+  object-fit: contain;
+}
+.design-origin.home .hero-logo {
+  width: min(78%, 425px);
+}
+.design-origin .hero-photo,
+.design-origin .feature-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.design-origin .feature-gallery .feature-item {
+  border-top: 1px solid color-mix(in srgb, var(--ink) 28%, transparent);
+}
+
+@media (max-width: 900px) {
+  .design-origin.home .hero-art {
+    position: relative;
+    inset: auto;
+    z-index: auto;
+    grid-row: 1;
+    width: 100%;
+    height: clamp(145px, 25vw, 235px);
+    border-radius: 20px;
+  }
+  .design-origin.home .has-art .hero-copy {
+    max-width: 680px;
+  }
+  .design-origin.home .hero-logo {
+    width: 100%;
+    height: 88%;
+  }
+}
+
+@media (max-width: 540px) {
+  .design-origin.home .hero h1 {
+    font-size: clamp(2.6rem, 13.35vw, 4.65rem);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .design-origin.home .hero-copy {
+    animation: hero-copy-in 420ms ease-out;
+  }
+  .design-origin.home .hero-logo {
+    animation: hero-logo-in 520ms ease-out;
+  }
+  .design-origin nav a {
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 5px;
+    transition: text-decoration-color 160ms ease-out;
+  }
+  .design-origin nav a:is(:hover, :focus-visible, [aria-current="page"]) {
+    text-decoration-color: currentColor;
+  }
+  @keyframes hero-copy-in {
+    from { opacity: .88; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes hero-logo-in {
+    from { transform: scale(.97); }
+    to { transform: scale(1); }
+  }
+}

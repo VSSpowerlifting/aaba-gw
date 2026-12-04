@@ -1,0 +1,7 @@
+---
+import StarterLayout from "../layouts/StarterLayout.astro";
+import site from '../data/site.json';
+const page=site.pages.find(p=>p.slug==="join");
+if(!page)throw new Error('Missing page data');
+---
+<StarterLayout page={page} />
