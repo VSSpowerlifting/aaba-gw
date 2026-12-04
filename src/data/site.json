@@ -18,7 +18,6 @@
     {
       "slug": "index",
       "label": "Home",
-      "title": "Asian American Business Association",
       "description": "The Asian American Business Association at the George Washington University.",
       "showLogo": true,
       "action": { "href": "about", "label": "About AABA" },

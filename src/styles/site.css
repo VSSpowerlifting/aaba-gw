@@ -122,6 +122,9 @@
   height: 100%;
   object-fit: contain;
 }
+.design-origin.home .hero-logo {
+  width: min(74%, 400px);
+}
 .design-origin .hero-photo,
 .design-origin .feature-photo {
   display: block;
@@ -148,6 +151,32 @@
   }
   .design-origin.home .hero-logo {
     width: 100%;
-    height: clamp(145px, 25vw, 235px);
+    height: 82%;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .design-origin.home .hero-copy {
+    animation: hero-copy-in 420ms ease-out;
+  }
+  .design-origin.home .hero-logo {
+    animation: hero-logo-in 520ms ease-out;
+  }
+  .design-origin nav a {
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 5px;
+    transition: text-decoration-color 160ms ease-out;
+  }
+  .design-origin nav a:is(:hover, :focus-visible, [aria-current="page"]) {
+    text-decoration-color: currentColor;
+  }
+  @keyframes hero-copy-in {
+    from { opacity: .88; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes hero-logo-in {
+    from { transform: scale(.97); }
+    to { transform: scale(1); }
   }
 }
