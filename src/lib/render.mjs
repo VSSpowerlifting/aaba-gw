@@ -111,8 +111,8 @@ function sectionBlocks(site, page) {
 export function body(site, page) {
   const home = page.slug === 'index';
   const sections = sectionBlocks(site, page);
-  const title = home ? site.university : page.title;
-  const lead = home ? site.name : page.lead || (!sections && page.empty);
+  const title = home ? site.name : page.title;
+  const lead = page.lead || (!sections && page.empty);
   const artwork = art(site, page);
   return `<div class="site design-${esc(site.id)} ${home ? 'home' : 'inner'}" style="${theme(site)}">
     <a class="skip" href="#main">Skip to content</a>
@@ -120,6 +120,7 @@ export function body(site, page) {
     <main id="main" tabindex="-1">
       <section class="hero wrap${artwork ? ' has-art' : ''}">
         <div class="hero-copy">
+          ${home ? `<p class="eyebrow">${esc(site.university)}</p>` : ''}
           <h1>${esc(title)}</h1>
           ${lead ? `<p class="lead">${esc(lead)}</p>` : ''}
           ${button(site, page.action)}

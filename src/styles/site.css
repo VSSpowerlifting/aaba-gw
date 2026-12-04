@@ -108,7 +108,15 @@
   border-radius: 0;
 }
 .design-origin.home .has-art .hero-copy {
-  max-width: min(680px, 59%);
+  max-width: min(700px, 59%);
+}
+.design-origin.home .hero h1 {
+  font-size: clamp(3.125rem, 7.25vw, 7.75rem);
+}
+.design-origin.home .hero .eyebrow {
+  font-size: .8rem;
+  letter-spacing: .1em;
+  text-wrap: balance;
 }
 .design-origin .hero-art--brand {
   display: grid;
@@ -123,7 +131,7 @@
   object-fit: contain;
 }
 .design-origin.home .hero-logo {
-  width: min(74%, 400px);
+  width: min(78%, 425px);
 }
 .design-origin .hero-photo,
 .design-origin .feature-photo {
@@ -151,7 +159,13 @@
   }
   .design-origin.home .hero-logo {
     width: 100%;
-    height: 82%;
+    height: 88%;
+  }
+}
+
+@media (max-width: 540px) {
+  .design-origin.home .hero h1 {
+    font-size: clamp(2.6rem, 13.35vw, 4.65rem);
   }
 }
 
