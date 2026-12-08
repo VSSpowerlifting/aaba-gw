@@ -3,6 +3,7 @@
   "name": "Asian American Business Association",
   "shortName": "AABA",
   "university": "The George Washington University",
+  "status": "AABA is a student association in formation and is registering with GW Student Involvement.",
   "accent": "#98272d",
   "ink": "#252c25",
   "bg": "#fff8ef",
@@ -18,58 +19,292 @@
     {
       "slug": "index",
       "label": "Home",
-      "description": "The Asian American Business Association at the George Washington University.",
+      "description": "The Asian American Business Association at the George Washington University offers professional development across the business disciplines within a community grounded in Asian American identity.",
+      "lead": "Professional development across the business disciplines, pursued within a community grounded in Asian American identity.",
       "showLogo": true,
       "action": { "href": "about", "label": "About AABA" },
       "sections": [
         {
+          "kind": "prose",
+          "eyebrow": "The association",
+          "title": "Careers are built in company.",
+          "body": [
+            "AABA brings together students at the George Washington University who are preparing for careers in consulting, finance, marketing, entrepreneurship, and technology. Founded by Emily Huang, the association rests on the conviction that professional skill develops faster, and travels further, among people who know one another well.",
+            "Its planned programming pairs practical preparation with mentorship from alumni and upperclassmen. Its community draws on the heritage and shared experience of Asian American students, and it welcomes every member of the university who supports its mission."
+          ],
+          "action": { "href": "about", "label": "Read the founding story" }
+        },
+        {
           "kind": "gallery",
-          "title": "Explore AABA",
+          "eyebrow": "Begin here",
+          "title": "Three ways into the association",
           "items": [
-            { "title": "About", "href": "about" },
-            { "title": "Events", "href": "events" },
-            { "title": "Leadership", "href": "leadership" }
+            {
+              "title": "Programming",
+              "href": "events",
+              "text": "Workshops, speaker panels, company visits, and mentorship, planned to begin in Spring 2027."
+            },
+            {
+              "title": "Membership",
+              "href": "join",
+              "text": "Open to every enrolled GW student, undergraduate or graduate, in any field of study."
+            },
+            {
+              "title": "Leadership",
+              "href": "leadership",
+              "text": "Seats on the founding Executive Board remain open to students who wish to help build the association."
+            }
           ]
         }
       ],
       "callout": {
-        "title": "Membership",
-        "action": { "href": "join", "label": "How to join" }
+        "title": "Membership is open to all GW students.",
+        "text": "There is no application. Registration will open once the association completes its registration with the university.",
+        "action": { "href": "join", "label": "Membership details" }
       }
     },
     {
       "slug": "about",
       "label": "About",
       "title": "About AABA",
-      "description": "AABA is the Asian American Business Association at the George Washington University in Washington, D.C.",
-      "lead": "We are the Asian American Business Association at the George Washington University in Washington, D.C.",
+      "description": "The founding vision, community, and present standing of the Asian American Business Association at the George Washington University.",
+      "lead": "A student association at the George Washington University, devoted to the professional development of its members and to Asian American community in business.",
       "showLogo": true,
-      "action": { "href": "join", "label": "How to join" }
+      "sections": [
+        {
+          "kind": "prose",
+          "eyebrow": "Founding",
+          "title": "A founder’s conviction",
+          "body": [
+            "Emily Huang founded the Asian American Business Association as a student at the George Washington University, with a clear view of what a business career requires beyond the classroom. Technical preparation matters a great deal. So do the relationships through which students learn how industries actually work and come to see themselves in positions of leadership.",
+            "AABA exists to make those relationships available early. Through mentorship, shared preparation, and sustained contact with alumni and working professionals, the association intends to give its members the skills, the network, and the community to succeed in business and, in time, to lead."
+          ]
+        },
+        {
+          "kind": "prose",
+          "eyebrow": "Identity",
+          "title": "A cultural home within a professional association",
+          "body": [
+            "Asian American identity gives AABA its community as well as its name. The association’s calendar is intended to include events that celebrate Asian American heritage alongside its workshops and panels, and its members share a setting in which questions of background, family, and ambition can be discussed among people who understand them.",
+            "That shared ground gives professional development a particular character. Advice carries further when it comes from someone who has traveled a similar path, and the confidence to pursue leadership grows in a community that expects it of its members. Membership is open to every GW student who supports the mission, and the association is stronger for that breadth."
+          ]
+        },
+        {
+          "kind": "prose",
+          "eyebrow": "Scope",
+          "title": "The whole of business, in one association",
+          "body": [
+            "The association addresses business in its full breadth, with consulting, finance, marketing, entrepreneurship, and technology all falling within its programming. A student may arrive uncertain of a direction and explore several, or arrive decided and prepare in depth. In either case the work of preparation is undertaken alongside a community that lasts beyond any single recruiting season."
+          ],
+          "action": { "href": "events", "label": "See the planned programming" }
+        },
+        {
+          "kind": "prose",
+          "eyebrow": "Alumni and employers",
+          "title": "Working with AABA",
+          "body": [
+            "AABA welcomes conversations with alumni, employers, and organizations interested in speaking to its members, hosting a company visit, mentoring students, or supporting its programming. Sponsorship arrangements will follow the George Washington University’s policies on outside funding.",
+            "A point of contact for these inquiries will be published here."
+          ]
+        },
+        {
+          "kind": "prose",
+          "eyebrow": "The association today",
+          "title": "A founding year",
+          "body": [
+            "AABA is in its founding stage. The association is registering with GW Student Involvement, and a constitution covering membership, the Executive Board, elections, finances, and conduct has been drafted for approval by the founding members and the university. Seats on the founding Executive Board remain open, and programming is planned to begin in Spring 2027."
+          ],
+          "action": { "href": "leadership", "label": "Meet the founding leadership" }
+        }
+      ],
+      "callout": {
+        "title": "Take part in the founding.",
+        "action": { "href": "join", "label": "Membership details" }
+      }
     },
     {
       "slug": "events",
       "label": "Events",
-      "title": "Events",
-      "description": "Upcoming events from the Asian American Business Association at the George Washington University.",
-      "empty": "No upcoming events are listed.",
-      "sections": []
+      "title": "Events and Programming",
+      "description": "Planned programming from the Asian American Business Association at the George Washington University, including workshops, speaker panels, company visits, mentorship, and cultural events.",
+      "lead": "AABA’s programming is planned to begin in Spring 2027 and spans consulting, finance, marketing, entrepreneurship, and technology. What follows describes what members can expect as the calendar takes shape.",
+      "sections": [
+        {
+          "kind": "editorial",
+          "eyebrow": "Preparation",
+          "title": "The practical work of a career",
+          "intro": "Instruction and individual feedback in the skills that recruiting and early professional life demand.",
+          "items": [
+            {
+              "title": "Career workshops",
+              "text": "Recurring sessions on résumés, interviewing, case preparation, and networking, taught with an emphasis on practice."
+            },
+            {
+              "title": "Résumé reviews and mock interviews",
+              "text": "Individual feedback for members before applications are submitted and interviews begin."
+            }
+          ]
+        },
+        {
+          "kind": "editorial",
+          "eyebrow": "Access",
+          "title": "A closer view of the professions",
+          "intro": "Direct contact with the people and firms that members hope to join.",
+          "items": [
+            {
+              "title": "Speaker panels",
+              "text": "Conversations with professionals about their fields and the decisions that shaped their careers."
+            },
+            {
+              "title": "Company visits",
+              "text": "Visits to employers that give members a direct view of how firms operate."
+            },
+            {
+              "title": "Mentorship",
+              "text": "A planned program pairing members with alumni and upperclassmen, for guidance that continues beyond a single event."
+            }
+          ]
+        },
+        {
+          "kind": "editorial",
+          "eyebrow": "Community",
+          "title": "The life of the association",
+          "intro": "Occasions that make the association a community as well as a professional resource.",
+          "items": [
+            {
+              "title": "Cultural events",
+              "text": "Events that celebrate Asian American heritage and the traditions members bring with them."
+            },
+            {
+              "title": "Socials",
+              "text": "Informal gatherings where members come to know one another outside professional settings."
+            }
+          ]
+        },
+        {
+          "kind": "prose",
+          "eyebrow": "Spring 2027",
+          "title": "The first semester",
+          "body": [
+            "The association’s first semester is expected to open with a general meeting, followed by an initial workshop and a first speaker event. Recruitment for open seats on the Executive Board will continue through the spring, with an election planned before the semester closes.",
+            "Dates, venues, and registration details will be published here as they are confirmed."
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Programming begins with membership.",
+        "action": { "href": "join", "label": "Membership details" }
+      }
     },
     {
       "slug": "leadership",
       "label": "Leadership",
       "title": "Leadership",
-      "description": "Leadership of the Asian American Business Association at the George Washington University.",
-      "empty": "The leadership roster is pending publication.",
-      "sections": []
+      "description": "The founding Executive Board of the Asian American Business Association at the George Washington University, with open board seats and planned committees.",
+      "lead": "AABA is led by a founding Executive Board that is still taking shape, and the students who join it now will set the association’s course.",
+      "sections": [
+        {
+          "kind": "editorial",
+          "eyebrow": "Executive Board",
+          "title": "The founding board",
+          "items": [
+            {
+              "meta": "Founder and President",
+              "title": "Emily Huang",
+              "text": "Emily founded AABA as a student at the George Washington University and serves as its first president."
+            },
+            {
+              "meta": "Founding Board Member",
+              "title": "Benjamin Yang"
+            }
+          ]
+        },
+        {
+          "kind": "ledger",
+          "eyebrow": "Open seats",
+          "title": "Positions on the founding board",
+          "intro": "The following seats are open to GW students who wish to help establish the association.",
+          "items": [
+            { "title": "Vice President" },
+            { "title": "Treasurer" },
+            { "title": "Secretary" },
+            { "title": "Vice President of Professional Development" },
+            { "title": "Vice President of Community and Culture" },
+            { "title": "Vice President of Marketing and Communications" },
+            { "title": "Vice President of External Relations" }
+          ],
+          "note": "Details on how to express interest in a seat will be published here."
+        },
+        {
+          "kind": "ledger",
+          "eyebrow": "Committees",
+          "title": "Where members will contribute",
+          "intro": "As the association grows, the Executive Board intends to establish committees through which members take a direct part in its work.",
+          "items": [
+            { "title": "Professional Development" },
+            { "title": "Events" },
+            { "title": "Marketing" },
+            { "title": "Mentorship" },
+            { "title": "Alumni Relations" }
+          ]
+        }
+      ],
+      "callout": {
+        "title": "Help build the association.",
+        "action": { "href": "join", "label": "Membership details" }
+      }
     },
     {
       "slug": "join",
       "label": "Join",
       "title": "Join AABA",
-      "description": "Membership information for the Asian American Business Association at the George Washington University.",
-      "empty": "Membership details are pending publication.",
+      "description": "Membership in the Asian American Business Association is open to every enrolled student at the George Washington University.",
+      "lead": "Membership is open to every enrolled student at the George Washington University, undergraduate or graduate, of any background, major, or year.",
       "action": null,
-      "sections": []
+      "sections": [
+        {
+          "kind": "prose",
+          "eyebrow": "The invitation",
+          "title": "A place in the association",
+          "body": [
+            "AABA’s focus is the professional development and community of Asian American students, and its membership is open to all who support that mission. No application is required.",
+            "Members will take part in workshops, résumé reviews, mock interviews, speaker panels, and company visits. They will have access to a mentorship program with alumni and upperclassmen, and they will share in the association’s social and cultural life. Together these offer preparation for, and access to, the careers members choose to pursue."
+          ],
+          "action": { "href": "events", "label": "See the planned programming" }
+        },
+        {
+          "kind": "notes",
+          "eyebrow": "Membership in practice",
+          "title": "Questions and answers",
+          "intro": "The arrangements described here are set out in the association’s draft constitution and will take effect upon its approval.",
+          "items": [
+            {
+              "title": "Who may join?",
+              "text": "Any currently enrolled undergraduate or graduate student at the George Washington University."
+            },
+            {
+              "title": "Is there an application?",
+              "text": "No. Membership does not require an application."
+            },
+            {
+              "title": "Are there dues?",
+              "text": "Annual dues are proposed at $5. The Executive Board may waive them in cases of financial need, and such requests are handled confidentially."
+            },
+            {
+              "title": "What is expected of members?",
+              "text": "Members pay dues or receive a waiver, attend events each semester, and follow the AABA Code of Conduct."
+            },
+            {
+              "title": "What does good standing confer?",
+              "text": "Members in good standing may vote, run for office, and join committees."
+            },
+            {
+              "title": "How do I sign up?",
+              "text": "Registration will open once AABA completes its registration with the university, and the details will appear on this page."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -89,21 +89,36 @@ function button(site, action) {
   return href ? `<a class="button" href="${esc(href)}">${esc(action.label)}</a>` : '';
 }
 
+// Section kinds. `gallery` keeps the template's three-column layout; the others
+// share the editorial two-column layout: `prose` sets paragraphs from `body`,
+// `ledger` sets short entries in two columns, and `notes` sets compact entries.
+const kinds = ['gallery', 'editorial', 'prose', 'ledger', 'notes'];
+
+function textLink(site, action) {
+  const href = actionHref(site, action?.href);
+  return href ? `<p class="feature-more"><a class="more" href="${esc(href)}">${esc(action.label)}</a></p>` : '';
+}
+
 function sectionBlocks(site, page) {
-  return (page.sections ?? []).filter((section) => section.items?.length).map((section) => {
-    const kind = section.kind === 'gallery' ? 'gallery' : 'editorial';
-    const items = section.items.map((item) => {
+  return (page.sections ?? []).filter((section) => section.items?.length || section.body?.length).map((section) => {
+    const kind = kinds.includes(section.kind) ? section.kind : 'editorial';
+    const items = (section.items ?? []).map((item) => {
       const href = actionHref(site, item.href);
       const title = esc(item.title);
       const heading = href ? `<a href="${esc(href)}">${title}</a>` : title;
       const photo = item.photo ? `<div class="feature-art"><div class="art">${image(item.photo, {
         className: 'feature-photo', alt: item.photo.alt, attributes: ' loading="lazy"',
       })}</div></div>` : '';
-      return `<article class="feature-item">${photo}<h3>${heading}</h3>${item.text ? `<p>${esc(item.text)}</p>` : ''}</article>`;
+      const meta = item.meta ? `<p class="feature-meta">${esc(item.meta)}</p>` : '';
+      return `<article class="feature-item">${photo}${meta}<h3>${heading}</h3>${item.text ? `<p>${esc(item.text)}</p>` : ''}</article>`;
     }).join('');
-    return `<section class="section wrap feature feature-${kind}">
-      <div class="feature-heading"><h2>${esc(section.title)}</h2>${section.intro ? `<p>${esc(section.intro)}</p>` : ''}</div>
-      <div class="feature-items">${items}</div>
+    const prose = (section.body ?? []).map((paragraph) => `<p>${esc(paragraph)}</p>`).join('');
+    const content = `${prose ? `<div class="feature-text">${prose}</div>` : ''}${
+      items ? `<div class="feature-items">${items}</div>` : ''}${
+      section.note ? `<p class="feature-note">${esc(section.note)}</p>` : ''}${textLink(site, section.action)}`;
+    return `<section class="section wrap feature${kind === 'gallery' ? '' : ' feature-editorial'} feature-${kind}">
+      <div class="feature-heading">${section.eyebrow ? `<p class="eyebrow">${esc(section.eyebrow)}</p>` : ''}<h2>${esc(section.title)}</h2>${section.intro ? `<p>${esc(section.intro)}</p>` : ''}</div>
+      <div class="feature-body">${content}</div>
     </section>`;
   }).join('');
 }
@@ -128,8 +143,8 @@ export function body(site, page) {
         ${artwork}
       </section>
       ${sections}
-      ${page.callout ? `<section class="cta wrap"><h2>${esc(page.callout.title)}</h2>${button(site, page.callout.action)}</section>` : ''}
+      ${page.callout ? `<section class="cta wrap"><h2>${esc(page.callout.title)}</h2>${page.callout.text ? `<p>${esc(page.callout.text)}</p>` : ''}${button(site, page.callout.action)}</section>` : ''}
     </main>
-    <footer class="footer wrap">${wordmark(site)}<p>${esc(site.university)}</p><a href="/join/">Join</a></footer>
+    <footer class="footer wrap">${wordmark(site)}<p>${esc(site.university)}</p><a href="/join/">Join</a>${site.status ? `<p class="footer-status">${esc(site.status)}</p>` : ''}</footer>
   </div>`;
 }

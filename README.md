@@ -18,7 +18,8 @@ Open the local URL printed by Astro. Use `npm run dev` while editing. The produc
 
 Edit `src/data/site.json` for page copy, navigation labels, brand colors, imagery and links. The public routes are `/`, `/about/`, `/events/`, `/leadership/`, and `/join/`. Keep `pages[].slug` aligned with the files in `src/pages/`.
 
-- Add approved content in a page’s `sections` array. Each section has a `title`, an optional `intro` and `items` with `title`, `text` and an optional `href`. Use `editorial` for a list, or `gallery` for the template’s three-column layout. The page’s `empty` message disappears when a section has entries.
+- Add approved content in a page’s `sections` array. Each section has a `title`, an optional `eyebrow` and `intro`, and a `kind`: `prose` sets the paragraphs listed in `body`; `editorial` lists `items` with a `title`, optional `meta` label, `text`, and `href`; `ledger` sets short entries in two columns; `notes` sets compact question-and-answer entries; and `gallery` keeps the template’s three-column layout. A section may also carry a `note` and an `action` link, and a page may end with a `callout`.
+- The `status` line in the footer states the association’s registration standing. Revise it when GW recognition is confirmed.
 - To add a photo, place the cleared image in `public/images/` and add a `photo` with `src`, `alt`, `width` and `height` to the page or section item. A page photo takes the place of the logo when both are configured.
 - To activate the Join button, add the approved membership URL or email in `action.href`, supply `action.label`, and update the page’s membership copy. There is no form backend.
 
@@ -28,11 +29,11 @@ The review build is marked `noindex`. After content and launch approval, set `ur
 
 | Page | Content to confirm or supply |
 | --- | --- |
-| About | Approved mission, founding context, and any affiliations the association wants to state publicly. |
-| Events | Confirmed event titles, dates and times, venues, and RSVP links. |
-| Leadership | Current roster and officer titles, with any approved bios and headshots. |
-| Join | Eligibility, how to join, current deadlines if any, and an official registration link or public contact. |
-| Sitewide | Approved hero or event photographs with permission to publish, captions and credits. The supplied crimson logo fills the Home and About image slots in this review. |
+| Sitewide | Registration status with GW Student Involvement, a public contact, and the Instagram and RevConnect links. |
+| About | Approval of the founding narrative, and a point of contact for alumni, employers, and sponsors. |
+| Events | Confirmed Spring 2027 dates, venues, and RSVP links, including the election timing. |
+| Leadership | Biographies, majors, graduation years, LinkedIn links, and headshots; Benjamin Yang’s final title; how students express interest in open seats; whether Mentorship and Alumni Relations are one committee or two. |
+| Join | The membership form link, the attendance requirement, and confirmation of dues once the constitution is approved. |
 
 ## Template attribution
 
