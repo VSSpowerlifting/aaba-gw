@@ -21,7 +21,7 @@ Edit `src/data/site.json` for page copy, navigation labels, brand colors, imager
 - Add approved content in a page’s `sections` array. Each section has a `title`, an optional `eyebrow` and `intro`, and a `kind`: `prose` sets the paragraphs listed in `body`; `editorial` lists `items` with a `title`, optional `meta` label, `text`, and `href`; `ledger` sets short entries in two columns; `notes` sets compact question-and-answer entries; and `gallery` keeps the template’s three-column layout. A section may also carry a `note` and an `action` link, and a page may end with a `callout`.
 - The `status` line in the footer states the association’s registration standing. Revise it when GW recognition is confirmed.
 - To add a photo, place the cleared image in `public/images/` and add a `photo` with `src`, `alt`, `width` and `height` to the page or section item. A page photo takes the place of the logo when both are configured.
-- To activate the Join button, add the approved membership URL or email in `action.href`, supply `action.label`, and update the page’s membership copy. There is no form backend.
+- The “Express Interest” buttons link to the AABA Interest Form, a Google Form that is separate from membership registration. To change the destination, update every matching `action.href` in `src/data/site.json`. The site itself has no form backend.
 
 The review build is marked `noindex`. After content and launch approval, set `url` to the approved HTTPS site origin and enable `readyToIndex`.
 
@@ -32,8 +32,8 @@ The review build is marked `noindex`. After content and launch approval, set `ur
 | Sitewide | Registration status with GW Student Involvement, a public contact, and the Instagram and RevConnect links. |
 | About | Approval of the founding narrative, and a point of contact for alumni, employers, and sponsors. |
 | Events | Confirmed Spring 2027 dates, venues, and RSVP links, including the election timing. |
-| Leadership | Biographies, majors, graduation years, LinkedIn links, and headshots; Benjamin Yang’s final title; how students express interest in open seats; whether Mentorship and Alumni Relations are one committee or two. |
-| Join | The membership form link, the attendance requirement, and confirmation of dues once the constitution is approved. |
+| Leadership | Biographies, majors, graduation years, LinkedIn links, and headshots; Benjamin Yang’s final title; whether Mentorship and Alumni Relations are one committee or two. |
+| Join | The formal registration link once GW recognition is confirmed, the attendance requirement, and confirmation of dues once the constitution is approved. |
 
 ## Template attribution
 
