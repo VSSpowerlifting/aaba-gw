@@ -46,7 +46,7 @@ The review build is marked `noindex`. After content and launch approval, set `ur
 | About | Approval of the founding narrative. |
 | Events | Confirmed Spring 2027 dates, venues, and RSVP links, including the election timing. |
 | Leadership | Approval of the six role descriptions, and optional headshots. |
-| Join | The membership registration link, the attendance requirement, and the $5 dues, which the page describes as proposed. |
+| Join | The membership registration link. |
 
 ## Template attribution
 

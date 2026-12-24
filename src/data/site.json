@@ -104,7 +104,7 @@
             { "title": "When has someone with a similar background helped you see a new possibility?" },
             { "title": "How has your background shaped the way you lead?" }
           ],
-          "note": "Asian American students and professionals will answer these in different ways, and we would like to hear the range. Every enrolled GW student is welcome in the conversation."
+          "note": "We bring GW students and alumni together to talk about how Asian American identity shapes their experiences at work."
         },
         {
           "kind": "prose",
@@ -209,7 +209,7 @@
       "slug": "join",
       "label": "Join",
       "title": "First, tell us you are interested",
-      "description": "How to express interest in AABA, what to select on the form, and what membership involves.",
+      "description": "How GW students can express interest in AABA membership, an Executive Board role, or both.",
       "lead": "Use one form to express interest in general membership, an open board role, or both. You will need your GW email address.",
       "action": { "href": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform", "label": "Open the interest form" },
       "sections": [
@@ -226,17 +226,6 @@
               "text": "Choose this if you would like to help run AABA in one of the six open board roles. You may select both.",
               "action": { "href": "leadership", "label": "Read about the board roles" }
             }
-          ]
-        },
-        {
-          "kind": "list",
-          "tone": "surface",
-          "title": "What membership involves",
-          "items": [
-            { "title": "Who may join", "text": "Any currently enrolled GW student, undergraduate or graduate, in any major. There is no application." },
-            { "title": "Dues", "text": "Annual dues are proposed at $5. The Executive Board may waive them in cases of financial need, and requests are confidential." },
-            { "title": "Participation", "text": "Members pay dues or receive a waiver, attend events each semester, and follow the AABA Code of Conduct." },
-            { "title": "Good standing", "text": "Members in good standing may vote and run for office." }
           ]
         },
         {
