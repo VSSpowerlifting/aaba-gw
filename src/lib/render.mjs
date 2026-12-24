@@ -36,33 +36,23 @@ export function theme(site) {
 export const notFound = {
   slug: '404',
   label: 'Page not found',
-  title: 'Page not found',
-  description: 'The page you requested could not be found.',
-  lead: 'The page you requested could not be found.',
-  action: { href: 'index', label: 'Back to home' },
+  title: 'This page is not here',
+  description: 'The address does not match a page on the AABA at GW site.',
+  lead: 'The address may have been mistyped or changed. Every page on the site is linked in the menu above.',
+  action: { href: 'index', label: 'Go to the home page' },
 };
 
 function image(asset, { className = '', alt = '', attributes = '' } = {}) {
   return `<img class="${className}" src="${esc(asset.src)}" alt="${esc(alt)}" width="${esc(asset.width)}" height="${esc(asset.height)}"${attributes}>`;
 }
 
-function wordmark(site) {
-  return `<a class="wordmark" href="/" aria-label="${esc(site.shortName)} home">
-    ${image(site.logo, { className: 'brand-logo' })}
-    <span>${esc(site.shortName)}</span>
+// The mark appears once on each page, here. On the home page it sits on a field
+// of its own burgundy; on the other pages it hangs from the top edge.
+function masthead(site) {
+  return `<a class="masthead" href="/">
+    ${image(site.logo, { className: 'mark', alt: site.shortName })}
+    <span class="masthead-name">${esc(site.name)} at GW</span>
   </a>`;
-}
-
-function art(site, page) {
-  if (page.photo) {
-    return `<div class="art hero-art">${image(page.photo, {
-      className: 'hero-photo', alt: page.photo.alt, attributes: ' fetchpriority="high"',
-    })}</div>`;
-  }
-  if (!page.showLogo) return '';
-  return `<div class="art hero-art hero-art--brand" aria-hidden="true">
-    ${image(site.logo, { className: 'hero-logo' })}
-  </div>`;
 }
 
 function nav(site, page) {
@@ -84,67 +74,76 @@ function actionHref(site, href) {
   }
 }
 
-function button(site, action) {
+function anchor(site, action, className) {
   const href = actionHref(site, action?.href);
-  return href ? `<a class="button" href="${esc(href)}">${esc(action.label)}</a>` : '';
+  return href ? `<a class="${className}" href="${esc(href)}">${esc(action.label)}</a>` : '';
 }
 
-// Section kinds. `gallery` keeps the template's three-column layout; the others
-// share the editorial two-column layout: `prose` sets paragraphs from `body`,
-// `ledger` sets short entries in two columns, and `notes` sets compact entries.
-const kinds = ['gallery', 'editorial', 'prose', 'ledger', 'notes'];
+const paragraph = (text, className) => text
+  ? `<p${className ? ` class="${className}"` : ''}>${esc(text)}</p>`
+  : '';
 
-function textLink(site, action) {
-  const href = actionHref(site, action?.href);
-  return href ? `<p class="feature-more"><a class="more" href="${esc(href)}">${esc(action.label)}</a></p>` : '';
-}
+// Section kinds. `prose` sets paragraphs from `body`. `questions` sets each item
+// title as a question, with an optional program name (`meta`) and `text`. `pair`
+// sets two items of equal weight side by side. `list` sets a heading and a
+// sentence per row, numbered when `ordered` is true.
+const kinds = {
+  prose: (site, section) => `<div class="prose">${(section.body ?? []).map((text) => paragraph(text)).join('')}</div>`,
+  questions: (site, section) => `<ul class="questions${
+    section.items.some((item) => item.meta || item.text) ? '' : ' questions-plain'}">${section.items.map((item) => `<li>
+      <h3>${esc(item.title)}</h3>${item.meta || item.text
+        ? `<div>${paragraph(item.meta, 'meta')}${paragraph(item.text)}</div>` : ''}
+    </li>`).join('')}</ul>`,
+  pair: (site, section) => `<div class="pair">${section.items.map((item) => `<div>
+      ${item.photo ? image(item.photo, { className: 'portrait', alt: item.photo.alt, attributes: ' loading="lazy"' }) : ''}
+      <h3>${esc(item.title)}</h3>${paragraph(item.meta, 'meta')}${paragraph(item.text)}${
+        item.action ? `<p>${anchor(site, item.action, 'more')}</p>` : ''}
+    </div>`).join('')}</div>`,
+  list: (site, section) => {
+    const tag = section.ordered ? 'ol' : 'ul';
+    return `<${tag} class="rows">${section.items.map((item) => `<li><h3>${esc(item.title)}</h3>${paragraph(item.text)}</li>`).join('')}</${tag}>`;
+  },
+};
 
 function sectionBlocks(site, page) {
-  return (page.sections ?? []).filter((section) => section.items?.length || section.body?.length).map((section) => {
-    const kind = kinds.includes(section.kind) ? section.kind : 'editorial';
-    const items = (section.items ?? []).map((item) => {
-      const href = actionHref(site, item.href);
-      const title = esc(item.title);
-      const heading = href ? `<a href="${esc(href)}">${title}</a>` : title;
-      const photo = item.photo ? `<div class="feature-art"><div class="art">${image(item.photo, {
-        className: 'feature-photo', alt: item.photo.alt, attributes: ' loading="lazy"',
-      })}</div></div>` : '';
-      const meta = item.meta ? `<p class="feature-meta">${esc(item.meta)}</p>` : '';
-      return `<article class="feature-item">${photo}${meta}<h3>${heading}</h3>${item.text ? `<p>${esc(item.text)}</p>` : ''}</article>`;
-    }).join('');
-    const prose = (section.body ?? []).map((paragraph) => `<p>${esc(paragraph)}</p>`).join('');
-    const content = `${prose ? `<div class="feature-text">${prose}</div>` : ''}${
-      items ? `<div class="feature-items">${items}</div>` : ''}${
-      section.note ? `<p class="feature-note">${esc(section.note)}</p>` : ''}${textLink(site, section.action)}`;
-    return `<section class="section wrap feature${kind === 'gallery' ? '' : ' feature-editorial'} feature-${kind}">
-      <div class="feature-heading">${section.eyebrow ? `<p class="eyebrow">${esc(section.eyebrow)}</p>` : ''}<h2>${esc(section.title)}</h2>${section.intro ? `<p>${esc(section.intro)}</p>` : ''}</div>
-      <div class="feature-body">${content}</div>
+  return (page.sections ?? []).map((section) => {
+    const kind = Object.hasOwn(kinds, section.kind) ? section.kind : 'prose';
+    const button = anchor(site, section.button, 'button');
+    const more = anchor(site, section.action, 'more');
+    return `<section class="section section-${kind}${section.tone === 'surface' ? ' on-surface' : ''}"${section.id ? ` id="${esc(section.id)}"` : ''}>
+      <div class="wrap">
+        <div class="section-heading"><h2>${esc(section.title)}</h2>${paragraph(section.intro)}</div>
+        <div class="section-body">
+          ${kinds[kind](site, section)}
+          ${paragraph(section.note, 'note')}
+          ${button || more ? `<p class="action">${button}${more}</p>` : ''}
+        </div>
+      </div>
     </section>`;
   }).join('');
 }
 
+function footer(site) {
+  const links = (site.links ?? []).map((entry) => anchor(site, entry, '')).filter(Boolean)
+    .map((entry) => `<li>${entry}</li>`).join('');
+  return `<footer class="footer"><div class="wrap">
+    ${paragraph(`${site.name} at GW`)}
+    ${links ? `<ul>${links}</ul>` : ''}
+  </div></footer>`;
+}
+
 export function body(site, page) {
-  const home = page.slug === 'index';
-  const sections = sectionBlocks(site, page);
-  const title = home ? site.name : page.title;
-  const lead = page.lead || (!sections && page.empty);
-  const artwork = art(site, page);
-  return `<div class="site design-${esc(site.id)} ${home ? 'home' : 'inner'}" style="${theme(site)}">
+  const button = anchor(site, page.action, 'button');
+  return `<div class="site ${page.slug === 'index' ? 'home' : 'inner'}">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="header wrap">${wordmark(site)}${nav(site, page)}</header>
+    <header class="header"><div class="wrap">${masthead(site)}${nav(site, page)}</div></header>
     <main id="main" tabindex="-1">
-      <section class="hero wrap${artwork ? ' has-art' : ''}">
-        <div class="hero-copy">
-          ${home ? `<p class="eyebrow">${esc(site.university)}</p>` : ''}
-          <h1>${esc(title)}</h1>
-          ${lead ? `<p class="lead">${esc(lead)}</p>` : ''}
-          ${button(site, page.action)}
-        </div>
-        ${artwork}
-      </section>
-      ${sections}
-      ${page.callout ? `<section class="cta wrap"><h2>${esc(page.callout.title)}</h2>${page.callout.text ? `<p>${esc(page.callout.text)}</p>` : ''}${button(site, page.callout.action)}</section>` : ''}
+      <section class="opener"><div class="wrap">
+        <h1>${esc(page.title)}</h1>
+        <div class="opener-copy">${paragraph(page.lead, 'lead')}${button}</div>
+      </div></section>
+      ${sectionBlocks(site, page)}
     </main>
-    <footer class="footer wrap">${wordmark(site)}<p>${esc(site.university)}</p><a href="/join/">Join</a>${site.status ? `<p class="footer-status">${esc(site.status)}</p>` : ''}</footer>
+    ${footer(site)}
   </div>`;
 }
