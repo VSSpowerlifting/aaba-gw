@@ -4,13 +4,13 @@ Open with the association’s purpose and the Spring 2027 invitation. Use a sing
 
 ## Identity
 
-The supplied mark sits on its own burgundy field. An original line drawing of the Lincoln Memorial and Washington Monument anchors the opening in Washington, D.C. Keep the illustration decorative. Its background matches the burgundy in site.json.
+The supplied mark sits on its own burgundy field. A photograph of office towers accompanies the opening. Keep it decorative and crop it horizontally on phones. The photograph has no implied connection to GW or an AABA event. See the README for the source and license.
 
 ## Typography and layout
 
 Use Newsreader for headings, links, and text. Two compact labels use the system sans serif. Keep the four existing colors and use hairlines to separate roles. Underlines indicate links. Expandable role titles use burgundy with plus and minus signs.
 
-The desktop layout pairs the heading with the illustration and the officer roster with open seats. On phones, the text and primary action come first. Native details elements make the responsibilities available by touch or keyboard without client-side scripts.
+The desktop layout pairs the heading with the photograph and the officer roster with open seats. On phones, the text and primary action come first. Native details elements make the responsibilities available by touch or keyboard without client-side scripts.
 
 ## Copy
 

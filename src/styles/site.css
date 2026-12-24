@@ -96,7 +96,13 @@ nav a:hover, nav a:last-child { text-decoration-line: underline; }
   padding-block: clamp(3.25rem, 5vw, 5rem);
 }
 .hero .caption { margin-bottom: 1.6rem; }
-.scene { width: 110%; margin-left: -5%; }
+.scene {
+  width: 94%;
+  margin-left: auto;
+  aspect-ratio: 1.22;
+  object-fit: cover;
+  filter: grayscale(.35) sepia(.24);
+}
 .lead { font-size: clamp(1.2rem, 1.6vw, 1.5rem); max-width: 26em; margin-top: 1.5rem; }
 .actions { justify-content: start; flex-wrap: wrap; gap: 1.25rem 2rem; margin-top: 2rem; }
 .split, .programs, .contact {
@@ -165,10 +171,10 @@ footer p { text-wrap: balance; }
   nav { width: 100%; gap: 0; font-size: clamp(1rem, 3.6vw, 1.15rem); }
   nav a { padding: .5rem 0 .8rem; }
   .hero .wrap, .split, .contact { grid-template-columns: 1fr; }
-  .hero .wrap { padding-block: 2.4rem 1.25rem; }
+  .hero .wrap { padding-block: 2.4rem 0; }
   .hero .caption { margin-bottom: 1.2rem; }
   h1 { font-size: clamp(1.65rem, 8.55vw, 4.1rem); }
-  .scene { width: min(78%, 21rem); margin: 1rem auto 0; }
+  .scene { width: 100%; margin: 2rem 0 0; aspect-ratio: 2.15; object-position: 50% 38%; }
   .actions { margin-top: 1.4rem; gap: 1rem 1.35rem; }
   .lead { margin-top: 1.15rem; max-width: 29em; }
   .button, .inline { font-size: 1.0625rem; }

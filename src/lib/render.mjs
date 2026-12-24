@@ -94,7 +94,7 @@ function home(site, page) {
         <a class="inline" href="/#leadership">View open roles</a>
       </div>
     </div>
-    <img class="scene" src="/images/potomac.svg" alt="" width="640" height="500">
+    <img class="scene" src="/images/office-towers.webp" alt="" width="1280" height="853" fetchpriority="high">
   </div></section>
   <section id="programs" class="wrap">
     <div class="split"><h2>${esc(programs.title)}</h2><p>${esc(programs.intro)}</p></div>
@@ -111,7 +111,7 @@ function home(site, page) {
     <section id="alumni-and-employers">
       <h2>${esc(alumni.title)}</h2>
       <p>${esc(alumni.text)}</p>
-      ${external(site.instagram, 'Message @aaba.gw on Instagram')}
+      <a class="inline" href="mailto:${esc(site.email)}">${esc(site.email)}</a>
     </section>
   </div>`;
 }

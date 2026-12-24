@@ -20,10 +20,14 @@ Edit `src/data/site.json` for the headline, programs, board roster, contact copy
 
 - Update the `board.officers` and `board.positions` arrays when a position is filled. The open count is computed from the positions.
 - Keep the fields in this order: finance, consulting, technology, marketing, business law, and entrepreneurship.
-- The Google Form records interest, separate from membership registration. All three interest links use `form`. The alumni link uses `instagram`.
+- The Google Form records interest, separate from membership registration. All three interest links use `form`. The alumni contact uses `email` for both the displayed address and the mail link.
 - Keep the existing `noindex` setting until search indexing is approved. The canonical URL also requires an HTTPS origin in `url`.
 
 See [_design/DESIGN.md](_design/DESIGN.md) for the brand and layout.
+
+## Photography
+
+The decorative [office tower photograph](https://unsplash.com/photos/low-angle-photo-of-city-high-rise-buildings-during-daytime-PhYq704ffdA) by Sean Pollock shows Toronto. The site serves a 1280 × 853 WebP copy locally under the [Unsplash License](https://unsplash.com/license).
 
 ## Template attribution
 
