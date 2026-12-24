@@ -13,7 +13,7 @@
   "readyToIndex": false,
   "url": "",
   "form": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform",
-  "instagram": "https://www.instagram.com/aaba.gw/",
+  "email": "aaba8799@gmail.com",
   "pages": [
     {
       "slug": "index",
@@ -89,7 +89,7 @@
       },
       "alumni": {
         "title": "Alumni and employers",
-        "text": "Interested in speaking on a panel, mentoring a student, or hosting a company visit? We would love to hear from you."
+        "text": "Interested in speaking on a panel, mentoring a student, or hosting a company visit? Email our board."
       }
     }
   ]
