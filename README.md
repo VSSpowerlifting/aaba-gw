@@ -1,6 +1,6 @@
 # Asian American Business Association at GW
 
-This static Astro site is the founder-review build for the Asian American Business Association at the George Washington University.
+A one-page static Astro site for the Asian American Business Association at the George Washington University.
 
 ## Preview locally
 
@@ -16,37 +16,14 @@ Open the local URL printed by Astro. Use `npm run dev` while editing. The produc
 
 ## Edit site content
 
-Edit `src/data/site.json` for page copy, navigation labels, brand colors, and links. The public routes are `/`, `/about/`, `/events/`, `/leadership/`, and `/join/`. Keep `pages[].slug` aligned with the files in `src/pages/`.
+Edit `src/data/site.json` for the headline, programs, board roster, contact copy, brand colors, and links. The homepage is the only content page. The four older routes redirect to its corresponding sections. Keep the IDs stable for bookmarks.
 
-Each page has a `title`, which becomes its only `h1`, a `description` for search results and link previews, a `lead`, and a list of `sections`. Every section has a `title` and a `kind`:
+- Update the `board.officers` and `board.positions` arrays when a position is filled. The open count is computed from the positions.
+- Keep the fields in this order: finance, consulting, technology, marketing, business law, and entrepreneurship.
+- The Google Form records interest, separate from membership registration. All three interest links use `form`. The alumni link uses `instagram`.
+- Keep the existing `noindex` setting until search indexing is approved. The canonical URL also requires an HTTPS origin in `url`.
 
-| Kind | Use |
-| --- | --- |
-| `prose` | Paragraphs listed in `body`. |
-| `questions` | Large questions from `items[].title`, each with an optional `meta` label and `text`. |
-| `pair` | Two entries of equal weight, such as the officers. An entry may carry `meta`, `text`, an `action`, and a `photo`. |
-| `list` | Rows with a `title` and one sentence of `text`. Add `"ordered": true` when the sequence matters. |
-
-A section may also carry an `intro`, a `note`, a `button`, an `action` link, an `id` for direct links, and `"tone": "surface"` for the darker ground.
-
-- When a board role is filled, update the Leadership headline and list, the Home section on open roles, and the count on Join.
-- Wherever the six fields appear, keep this order: finance, consulting, technology, marketing, business law, and entrepreneurship.
-- To add an officer’s headshot, place the cleared image in `public/images/` and add a `photo` with `src`, `alt`, `width`, and `height` to that officer’s entry.
-- The interest form is a Google Form, separate from membership registration. To change the destination, update every matching `href` in `src/data/site.json`. The site itself has no form backend.
-
-Design decisions are recorded in [_design/DESIGN.md](_design/DESIGN.md).
-
-The review build is marked `noindex`. After content and launch approval, set `url` to the approved HTTPS site origin and enable `readyToIndex`.
-
-## Founder review
-
-| Page | Content to confirm or supply |
-| --- | --- |
-| Sitewide | Whether alumni and employers should have a contact besides Instagram. |
-| About | Approval of the founding narrative. |
-| Events | Confirmed Spring 2027 dates, venues, and RSVP links, including the election timing. |
-| Leadership | Approval of the six role descriptions, and optional headshots. |
-| Join | The membership registration link. |
+See [_design/DESIGN.md](_design/DESIGN.md) for the brand and layout.
 
 ## Template attribution
 

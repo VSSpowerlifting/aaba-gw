@@ -10,233 +10,87 @@
     "width": 800,
     "height": 800
   },
-  "links": [
-    { "href": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform", "label": "Student interest form" },
-    { "href": "https://www.instagram.com/aaba.gw/", "label": "@aaba.gw on Instagram" }
-  ],
   "readyToIndex": false,
   "url": "",
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform",
+  "instagram": "https://www.instagram.com/aaba.gw/",
   "pages": [
     {
       "slug": "index",
-      "label": "Home",
-      "title": "What would you ask a GW alum?",
-      "description": "For George Washington University students exploring business careers. Workshops, alumni panels, company visits, and mentorship are planned for Spring 2027.",
-      "lead": "AABA is for George Washington University students interested in finance, consulting, technology, marketing, business law, and entrepreneurship. Our first programs are planned for Spring 2027.",
-      "action": { "href": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform", "label": "Open the interest form" },
-      "sections": [
-        {
-          "kind": "questions",
-          "title": "Planned for Spring 2027",
-          "intro": "Four kinds of programs, each with a question we hope it will answer.",
-          "items": [
-            {
-              "title": "How did you choose between two offers?",
-              "meta": "Alumni panels",
-              "text": "GW graduates talk through the decisions behind their careers and take questions from the room."
-            },
-            {
-              "title": "What does a strong interview answer sound like?",
-              "meta": "Workshops",
-              "text": "Practice aloud, and revise a résumé with students who have been through recruiting."
-            },
-            {
-              "title": "What would I do here in an ordinary week?",
-              "meta": "Company visits",
-              "text": "Meet an employer on site and ask about the work itself."
-            },
-            {
-              "title": "How did you explain this career to your family?",
-              "meta": "Mentorship",
-              "text": "Get to know an alum or a more experienced student who has already had that conversation."
-            }
-          ],
-          "action": { "href": "events", "label": "See how the semester may unfold" }
-        },
-        {
-          "kind": "pair",
-          "tone": "surface",
-          "title": "For students at either end of a job search",
-          "items": [
-            {
-              "title": "You have done this before",
-              "text": "Seniors and graduate students know what an interview season feels like, and some have already changed careers. AABA needs that experience among its mentors and on its board."
-            },
-            {
-              "title": "You are still deciding",
-              "text": "You do not need a business major or a finished résumé. Come to a panel, listen to how people describe their work, and ask the question you have been saving."
-            }
-          ],
-          "note": "To hear about events, select “General membership” on the interest form."
-        },
-        {
-          "kind": "prose",
-          "title": "Six board roles are open",
-          "body": [
-            "Emily Huang, Founder & President, and Benjamin Yang, Executive Vice President, are building AABA’s first Executive Board. They are looking for a Treasurer, a Secretary, and vice presidents of Professional Development, Community & Culture, Marketing & Communications, and External Relations.",
-            "To express interest in a role, select “Executive Board leadership” on the interest form."
-          ],
-          "button": { "href": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform", "label": "Open the interest form" },
-          "action": { "href": "leadership", "label": "Read what each role does" }
-        }
-      ]
-    },
-    {
-      "slug": "about",
-      "label": "About",
-      "title": "Who do you ask first?",
-      "description": "Why Emily Huang founded AABA as a GW student, the questions it hopes to discuss, and how alumni and employers can reach the board.",
-      "lead": "Career advice often comes from whoever happens to be close by. Emily Huang founded AABA so that more GW students would have someone to ask.",
-      "sections": [
-        {
-          "kind": "prose",
-          "title": "Why AABA began",
-          "body": [
-            "A business course can teach valuation or market research. How a field hires, or what the first year on the job is like, is harder to learn without someone who will explain it.",
-            "AABA is meant to bring those conversations forward, first among students and then with alumni and working professionals."
-          ]
-        },
-        {
-          "kind": "questions",
-          "tone": "surface",
-          "title": "Questions we want to discuss",
-          "items": [
-            { "title": "When has someone with a similar background helped you see a new possibility?" },
-            { "title": "How has your background shaped the way you lead?" }
-          ],
-          "note": "We bring GW students and alumni together to talk about how Asian American identity shapes their experiences at work."
-        },
-        {
-          "kind": "prose",
-          "id": "alumni-and-employers",
-          "title": "For alumni and employers",
-          "body": [
-            "The interest form is for current students. If you would like to speak on a panel, host a visit, or mentor a student, please send a message to @aaba.gw on Instagram. Benjamin Yang coordinates these conversations for the board.",
-            "Any sponsorships will follow GW policies on outside funding."
-          ],
-          "action": { "href": "https://www.instagram.com/aaba.gw/", "label": "Message @aaba.gw on Instagram" }
-        }
-      ]
-    },
-    {
-      "slug": "events",
-      "label": "Events",
-      "title": "Spring 2027",
-      "description": "Plans for AABA’s first semester at GW, from an opening general meeting to an election before the semester closes.",
-      "lead": "This is the plan for AABA’s first semester. Dates, locations, and registration links will be posted here.",
-      "sections": [
-        {
-          "kind": "list",
-          "ordered": true,
-          "title": "The expected order",
-          "intro": "Recruitment for the open board roles will continue through the spring.",
-          "items": [
-            { "title": "General meeting", "text": "Meet the board and hear what is planned for the semester." },
-            { "title": "First workshop", "text": "Practice one of the skills that recruiting asks for." },
-            { "title": "First speaker event", "text": "Hear from an alum or working professional, with time for questions." },
-            { "title": "Election", "text": "Planned before the semester closes." }
-          ]
-        },
-        {
-          "kind": "list",
-          "title": "The programs",
-          "intro": "Topics will come from finance, consulting, technology, marketing, business law, and entrepreneurship.",
-          "items": [
-            { "title": "Workshops", "text": "Practice with résumés, interviews, and cases, with individual feedback before applications go out." },
-            { "title": "Alumni panels", "text": "GW graduates in different lines of work answering the same questions, including yours." },
-            { "title": "Company visits", "text": "Time at an employer’s office with people who can describe the job and how they came to it." },
-            { "title": "Mentorship", "text": "Pairings with alumni and more experienced students, for advice that continues beyond a single event." }
-          ]
-        },
-        {
-          "kind": "prose",
-          "title": "Suggest a topic or a speaker",
-          "body": [
-            "The interest form has a space for programming suggestions. Name a speaker you would like to hear, or a question you have not been able to get answered."
-          ],
-          "button": { "href": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform", "label": "Open the interest form" }
-        }
-      ]
-    },
-    {
-      "slug": "leadership",
-      "label": "Leadership",
-      "title": "Two officers, six open roles",
-      "description": "Meet Emily Huang and Benjamin Yang, and read what each of the six open roles on AABA’s first Executive Board does.",
-      "lead": "The students who join AABA’s first Executive Board will help decide how the association works.",
-      "sections": [
-        {
-          "kind": "pair",
-          "title": "The officers",
-          "items": [
-            {
-              "title": "Emily Huang",
-              "meta": "Founder & President",
-              "text": "Emily founded AABA as a GW student. She sets priorities with the board and represents AABA at GW."
-            },
-            {
-              "title": "Benjamin Yang",
-              "meta": "Executive Vice President",
-              "text": "Benjamin is Emily’s deputy across the organization. He coordinates the board and leads initial alumni and employer outreach."
-            }
-          ]
-        },
-        {
-          "kind": "list",
-          "title": "The open roles",
-          "items": [
-            { "title": "Treasurer", "text": "Build the budget, track spending, and prepare funding requests." },
-            { "title": "Secretary", "text": "Keep membership records and circulate the board’s decisions and next steps." },
-            { "title": "VP of Professional Development", "text": "Design workshops and connect members with mentors." },
-            { "title": "VP of Community & Culture", "text": "Welcome new members and lead conversations about Asian American experiences at work." },
-            { "title": "VP of Marketing & Communications", "text": "Run AABA’s social channels and keep GW students informed about events." },
-            { "title": "VP of External Relations", "text": "Invite speakers, arrange company visits, and follow up with alumni and hosts." }
-          ],
-          "note": "Benjamin is making the first introductions to alumni and employers. The VP of External Relations will take on speakers, visits, and follow-up as a continuing responsibility."
-        },
-        {
-          "kind": "prose",
-          "tone": "surface",
-          "title": "If one of these interests you",
-          "body": [
-            "Open the interest form and select “Executive Board leadership.” The form does not list individual roles, so you do not need to choose one."
-          ],
-          "button": { "href": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform", "label": "Open the interest form" }
-        }
-      ]
-    },
-    {
-      "slug": "join",
-      "label": "Join",
-      "title": "First, tell us you are interested",
-      "description": "How GW students can express interest in AABA membership, an Executive Board role, or both.",
-      "lead": "Use one form to express interest in general membership, an open board role, or both. You will need your GW email address.",
-      "action": { "href": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform", "label": "Open the interest form" },
-      "sections": [
-        {
-          "kind": "pair",
-          "title": "What to select on the form",
-          "items": [
-            {
-              "title": "“General membership”",
-              "text": "Choose this to hear about events and how to register as a member."
-            },
-            {
-              "title": "“Executive Board leadership”",
-              "text": "Choose this if you would like to help run AABA in one of the six open board roles. You may select both.",
-              "action": { "href": "leadership", "label": "Read about the board roles" }
-            }
-          ]
-        },
-        {
-          "kind": "prose",
-          "title": "If you are not a current student",
-          "body": [
-            "The form asks for a GW email address. Alumni and employers can reach the board on Instagram instead."
-          ],
-          "action": { "href": "https://www.instagram.com/aaba.gw/", "label": "Message @aaba.gw on Instagram" }
-        }
-      ]
+      "title": "A professional community grounded in Asian American identity.",
+      "description": "The Asian American Business Association at the George Washington University brings students and alumni together around careers in business. Join us in Spring 2027.",
+      "lead": "AABA connects GW students pursuing careers in business with peers, alumni, and employers.",
+      "season": "Spring 2027 recruitment",
+      "programs": {
+        "title": "Spring 2027 programs",
+        "intro": "We are planning events across finance, consulting, technology, marketing, business law, and entrepreneurship.",
+        "items": [
+          {
+            "title": "Workshops",
+            "text": "Get feedback on your résumé and practice interviews with peers."
+          },
+          {
+            "title": "Alumni panels",
+            "text": "Hear how GW graduates chose their fields and what made them change course."
+          },
+          {
+            "title": "Company visits",
+            "text": "Meet teams at their offices and ask about their latest projects."
+          },
+          {
+            "title": "Mentorship",
+            "text": "Learn from a mentor or share your experience with a fellow student."
+          }
+        ]
+      },
+      "board": {
+        "title": "Founding Executive Board",
+        "label": "Open positions",
+        "officers": [
+          {
+            "name": "Emily Huang",
+            "role": "Founder & President"
+          },
+          {
+            "name": "Benjamin Yang",
+            "role": "Executive Vice President"
+          }
+        ],
+        "positions": [
+          {
+            "title": "Treasurer",
+            "text": "Set the semester budget, track spending, and prepare funding requests for events."
+          },
+          {
+            "title": "Secretary",
+            "text": "Keep the membership roster, record board decisions, and follow up on action items."
+          },
+          {
+            "title": "VP of Professional Development",
+            "text": "Plan recruiting workshops and match students with alumni and peer mentors."
+          },
+          {
+            "title": "VP of Community & Culture",
+            "text": "Welcome new members and lead conversations about Asian American experiences at work."
+          },
+          {
+            "title": "VP of Marketing & Communications",
+            "text": "Manage AABA’s social channels, design event announcements, and lead recruitment campaigns."
+          },
+          {
+            "title": "VP of External Relations",
+            "text": "Invite speakers, organize company visits, and stay in touch with alumni and employers after each event."
+          }
+        ]
+      },
+      "join": {
+        "title": "Join AABA",
+        "text": "Use your GW email to express interest in general membership, Executive Board leadership, or both."
+      },
+      "alumni": {
+        "title": "Alumni and employers",
+        "text": "Interested in speaking on a panel, mentoring a student, or hosting a company visit? We would love to hear from you."
+      }
     }
   ]
 }

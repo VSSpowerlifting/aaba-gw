@@ -1,7 +1,3 @@
 ---
-import StarterLayout from "../layouts/StarterLayout.astro";
-import site from '../data/site.json';
-const page=site.pages.find(p=>p.slug==="events");
-if(!page)throw new Error('Missing page data');
+return Astro.redirect('/#programs', 301);
 ---
-<StarterLayout page={page} />
