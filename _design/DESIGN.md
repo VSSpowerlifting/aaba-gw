@@ -1,23 +1,17 @@
 # AABA design notes
 
-The site should feel like the first conversation a student has with AABA. Its strongest visual element is a question, set large in Newsreader.
+Open with the association’s purpose and the Spring 2027 invitation. Use a single scrolling page with short program descriptions, the officers and open roles, and distinct contact options for students and professionals.
 
-## Mark
+## Identity
 
-The square mark is used as supplied. On Home its burgundy matches the opening field, so the letters stand directly on the page as they do on a poster. On the inner pages it hangs from the top edge as a square. It appears once per page.
+The supplied mark sits on its own burgundy field. An original line drawing of the Lincoln Memorial and Washington Monument anchors the opening in Washington, D.C. Keep the illustration decorative. Its background matches the burgundy in site.json.
 
-## Color
+## Typography and layout
 
-`site.json` holds four colors: burgundy for the opening field, headlines, and actions; warm ivory for the page; a deeper ivory for one section that needs its own ground; and a warm near-black for text. Avoid adding a fifth.
+Use Newsreader for headings, links, and text. Two compact labels use the system sans serif. Keep the four existing colors and use hairlines to separate roles. Underlines indicate links. Expandable role titles use burgundy with plus and minus signs.
 
-## Type
+The desktop layout pairs the heading with the illustration and the officer roster with open seats. On phones, the text and primary action come first. Native details elements make the responsibilities available by touch or keyboard without client-side scripts.
 
-Newsreader sets everything, and its optical sizes separate headlines from text. Headlines are regular weight. Semibold is reserved for links, buttons, and labels.
+## Copy
 
-## Layout
-
-Wide screens share three equal columns, and every heading, row, and paragraph starts on one of their left edges. Hairlines separate entries. Below 56rem the page becomes a single column and the menu moves under the mark.
-
-## Writing
-
-Speak directly to students in complete sentences. Describe Spring 2027 programs as plans, and leave out explanations of the association’s registration. Keep general interest, membership, and board roles distinct. Leave out photographs, partners, and testimonials until there are real ones to show.
+Prioritize the association’s Asian American focus and its professional programs. Describe spring plans without inventing dates or partners. Distinguish interest from enrollment. Keep instructions short and avoid repeating the list of positions.
