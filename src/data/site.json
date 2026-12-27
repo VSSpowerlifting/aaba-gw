@@ -49,11 +49,23 @@
         "officers": [
           {
             "name": "Emily Huang",
-            "role": "Founder & President"
+            "role": "Co-Founder & President",
+            "photo": {
+              "src": "/images/emily-huang.webp",
+              "width": 800,
+              "height": 800
+            },
+            "bio": "Emily Huang is a media law teaching assistant with an interest in litigation. Her legal experience includes an internship at the University of Sydney and a student consulting role at Gilbert + Tobin."
           },
           {
             "name": "Benjamin Yang",
-            "role": "Executive Vice President"
+            "role": "Co-Founder & Executive Vice President",
+            "photo": {
+              "src": "/images/benjamin-yang.webp",
+              "width": 800,
+              "height": 800
+            },
+            "bio": "Benjamin is the founder and CEO of Stratellar, a market intelligence firm focused on critical minerals and industrial strategy. His interests lie in international business, trade policy, and infrastructure finance."
           }
         ],
         "positions": [

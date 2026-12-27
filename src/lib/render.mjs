@@ -64,19 +64,24 @@ function header(site) {
 }
 
 function boardSection(site, board) {
-  return `<section id="leadership" class="tint"><div class="wrap split">
-    <div>
-      <h2>${esc(board.title)}</h2>
-      <dl class="officers">${board.officers.map(({ name, role }) => `<div>
-        <dt>${esc(name)}</dt><dd>${esc(role)}</dd>
-      </div>`).join('')}</dl>
-    </div>
+  return `<section id="leadership" class="tint"><div class="wrap">
+    <h2>${esc(board.title)}</h2>
+    <ul class="officers">
+      ${board.officers.map(({ name, role, photo, bio }) => `<li class="officer">
+        ${photo ? `<img class="officer-photo" src="${esc(photo.src)}" alt="" width="${esc(photo.width)}" height="${esc(photo.height)}" loading="lazy" decoding="async">` : ''}
+        <h3>${esc(name)}</h3>
+        <p class="officer-role">${esc(role)}</p>
+        ${bio ? `<p class="officer-bio">${esc(bio)}</p>` : ''}
+      </li>`).join('')}
+    </ul>
     <div class="positions">
       <h3 class="caption">${esc(board.label)} (${board.positions.length})</h3>
-      ${board.positions.map(({ title, text }) => `<details>
-        <summary>${esc(title)}</summary>
-        <p>${esc(text)}</p>
-      </details>`).join('')}
+      <div class="position-list">
+        ${board.positions.map(({ title, text }) => `<details>
+          <summary>${esc(title)}</summary>
+          <p>${esc(text)}</p>
+        </details>`).join('')}
+      </div>
       ${external(site.form, 'Express interest in a board role')}
     </div>
   </div></section>`;
