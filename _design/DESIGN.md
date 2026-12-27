@@ -16,7 +16,7 @@ Use Newsreader throughout. Size and position establish the hierarchy, without sm
 
 Programs and open positions share one pair of columns, five parts to seven, with hairlines between entries.
 
-The founders’ portraits are the same size and meet at the center of the page. Each biography sits on the outer side of its portrait, with the two names on the same line. On tablets the text moves beneath the portraits, which remain side by side. On phones each founder is stacked, portrait first. Keep the two profiles equal in size and treatment. The open positions follow in the same section, with the interest form beside the list.
+The founders’ portraits are the same size and meet at the center of the page. Each biography sits on the outer side of its portrait, with the two names on the same line. Below 1280 px, where that column would be too narrow to read comfortably, the text moves beneath the portraits. They remain side by side and grow no taller than 576 px, so they fit a laptop screen. On phones each founder is stacked, portrait first. Keep the two profiles equal in size and treatment. The open positions follow in the same section, with the interest form beside the list. They have their own anchor, `#open-positions`, so the opening can link past the profiles.
 
 Native details elements make the responsibilities available by touch or keyboard without client-side scripts.
 

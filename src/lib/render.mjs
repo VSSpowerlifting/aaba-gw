@@ -84,7 +84,7 @@ function boardSection(site, board) {
         </div>
       </li>`).join('')}
     </ul>
-    <div class="positions columns">
+    <section id="open-positions" class="positions columns">
       <div class="invitation">
         <h3>${esc(board.label)}</h3>
         ${interestLink(site.form, 'Express interest in a board role')}
@@ -95,7 +95,7 @@ function boardSection(site, board) {
           <p>${esc(text)}</p>
         </details>`).join('')}
       </div>
-    </div>
+    </section>
   </div></section>`;
 }
 
@@ -108,7 +108,7 @@ function home(site, page) {
       <p class="lead">${esc(page.lead)}</p>
       <div class="actions">
         ${interestLink(site.form, 'Express interest')}
-        <a class="inline" href="/#leadership">View open roles</a>
+        <a class="inline" href="/#open-positions">View open roles</a>
         <p class="season">${esc(page.season)}</p>
       </div>
     </div>

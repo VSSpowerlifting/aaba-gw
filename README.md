@@ -19,7 +19,7 @@ Open the local URL printed by Astro. Use `npm run dev` while editing. The produc
 Edit `src/data/site.json` for the headline, programs, board roster, contact copy, brand colors, and links. The homepage is the only content page. The four older routes redirect to its corresponding sections. Keep the IDs stable for bookmarks.
 
 - Update the `board.officers` and `board.positions` arrays when a position is filled.
-- Portraits are cropped to 4:5 from the top. Set `focus` to move the crop left or right and `zoom` to match the size of the heads. Neither changes the image file.
+- Portraits are cropped to 4:5 from the top, and closer to square on small laptops. Set `focus` to move the crop left or right and `zoom` to match the size of the heads. Neither changes the image file.
 - Keep the fields in this order: finance, consulting, technology, marketing, business law, and entrepreneurship.
 - The Google Form records interest, separate from membership registration. All three interest links use `form`. The alumni contact uses `email` for both the displayed address and the mail link.
 - Keep the existing `noindex` setting until search indexing is approved. The canonical URL also requires an HTTPS origin in `url`.
