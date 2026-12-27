@@ -18,16 +18,27 @@ Open the local URL printed by Astro. Use `npm run dev` while editing. The produc
 
 Edit `src/data/site.json` for the headline, programs, board roster, contact copy, brand colors, and links. The homepage is the only content page. The four older routes redirect to its corresponding sections. Keep the IDs stable for bookmarks.
 
-- Update the `board.officers` and `board.positions` arrays when a position is filled. The open count is computed from the positions.
+- Update the `board.officers` and `board.positions` arrays when a position is filled.
+- Portraits are cropped to 4:5 from the top, and closer to square on small laptops. Set `focus` to move the crop left or right and `zoom` to match the size of the heads. Neither changes the image file.
 - Keep the fields in this order: finance, consulting, technology, marketing, business law, and entrepreneurship.
 - The Google Form records interest, separate from membership registration. All three interest links use `form`. The alumni contact uses `email` for both the displayed address and the mail link.
 - Keep the existing `noindex` setting until search indexing is approved. The canonical URL also requires an HTTPS origin in `url`.
 
 See [_design/DESIGN.md](_design/DESIGN.md) for the brand and layout.
 
+## Textures and mark
+
+`cloth.webp`, `paper.webp`, and `aaba-mark.webp` in `public/images/` are generated from code and from `aaba-logo.png`. To change them, edit [_design/materials.mjs](_design/materials.mjs) and run it from the repository root after `npm ci`:
+
+```sh
+node _design/materials.mjs
+```
+
+The script uses `sharp`, which Astro installs. The original logo file remains the favicon.
+
 ## Photography
 
-The decorative [office tower photograph](https://unsplash.com/photos/low-angle-photo-of-city-high-rise-buildings-during-daytime-PhYq704ffdA) by Sean Pollock shows Toronto. The site serves a 1280 × 853 WebP copy locally under the [Unsplash License](https://unsplash.com/license).
+The decorative [office tower photograph](https://unsplash.com/photos/low-angle-photo-of-city-high-rise-buildings-during-daytime-PhYq704ffdA) by Sean Pollock shows Toronto. The site serves a 1280 × 853 WebP copy locally under the [Unsplash License](https://unsplash.com/license). The burgundy treatment is applied in CSS, so the file itself is unaltered.
 
 ## Template attribution
 
