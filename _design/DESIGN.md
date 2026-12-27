@@ -10,7 +10,7 @@ The supplied mark sits on its own burgundy field. A photograph of office towers 
 
 Use Newsreader for headings, links, and text. Two compact labels use the system sans serif. Keep the four existing colors and use hairlines to separate roles. Underlines indicate links. Expandable role titles use burgundy with plus and minus signs.
 
-The desktop layout pairs the heading with the photograph and the officer roster with open seats. On phones, the text and primary action come first. Native details elements make the responsibilities available by touch or keyboard without client-side scripts.
+The desktop layout pairs the heading with the photograph and the two founding officer profiles above the open seats. The founders use equally sized square portraits and short biographies without cards; the open roles form a two-column list below. On phones, the text and primary action come first, and the founder profiles and open roles stack. Native details elements make the responsibilities available by touch or keyboard without client-side scripts.
 
 ## Copy
 
