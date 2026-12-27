@@ -10,6 +10,11 @@
     "width": 800,
     "height": 800
   },
+  "mark": {
+    "src": "/images/aaba-mark.webp",
+    "width": 512,
+    "height": 476
+  },
   "readyToIndex": false,
   "url": "",
   "form": "https://docs.google.com/forms/d/e/1FAIpQLScqKtnXmrdAUe6FB-s-O4oMXqmsMcKGiNtDIH78gQwQX1ZNMw/viewform",
@@ -53,7 +58,8 @@
             "photo": {
               "src": "/images/emily-huang.webp",
               "width": 800,
-              "height": 800
+              "height": 800,
+              "focus": "80%"
             },
             "bio": "Emily Huang is a media law teaching assistant with an interest in litigation. Her legal experience includes an internship at the University of Sydney and a student consulting role at Gilbert + Tobin."
           },
@@ -63,7 +69,8 @@
             "photo": {
               "src": "/images/benjamin-yang.webp",
               "width": 800,
-              "height": 800
+              "height": 800,
+              "zoom": 1.12
             },
             "bio": "Benjamin is the founder and CEO of Stratellar, a market intelligence firm focused on critical minerals and industrial strategy. His interests lie in international business, trade policy, and infrastructure finance."
           }

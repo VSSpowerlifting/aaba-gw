@@ -4,13 +4,27 @@ Open with the association’s purpose and the Spring 2027 invitation. Use a sing
 
 ## Identity
 
-The supplied mark sits on its own burgundy field. A photograph of office towers accompanies the opening. Keep it decorative and crop it horizontally on phones. The photograph has no implied connection to GW or an AABA event. See the README for the source and license.
+The site is made like a bound book. Burgundy cloth covers the opening and the close, and the pages between them are cream paper. The weave and the paper grain are quiet tiles that change the tone of a color without adding a new one. Keep the four existing colors.
+
+The AABA mark is set in cream directly on the cloth. The version on its own burgundy field remains the favicon.
+
+A photograph of office towers is printed into the cover in a single ink, behind the headline. The towers rise to the right, and the left side stays clear for text. On phones they stand at the foot of the cover. Keep the photograph decorative. It has no implied connection to GW or an AABA event. See the README for the source and license.
 
 ## Typography and layout
 
-Use Newsreader for headings, links, and text. Two compact labels use the system sans serif. Keep the four existing colors and use hairlines to separate roles. Underlines indicate links. Expandable role titles use burgundy with plus and minus signs.
+Use Newsreader throughout. Size and position establish the hierarchy, without small labels above headings. Underlines indicate links, and solid blocks are reserved for the interest form.
 
-The desktop layout pairs the heading with the photograph and the two founding officer profiles above the open seats. The founders use equally sized square portraits and short biographies without cards; the open roles form a two-column list below. On phones, the text and primary action come first, and the founder profiles and open roles stack. Native details elements make the responsibilities available by touch or keyboard without client-side scripts.
+Programs and open positions share one pair of columns, five parts to seven, with hairlines between entries.
+
+The founders’ portraits are the same size and meet at the center of the page. Each biography sits on the outer side of its portrait, with the two names on the same line. On tablets the text moves beneath the portraits, which remain side by side. On phones each founder is stacked, portrait first. Keep the two profiles equal in size and treatment. The open positions follow in the same section, with the interest form beside the list.
+
+Native details elements make the responsibilities available by touch or keyboard without client-side scripts.
+
+## Motion
+
+The opening is the one staged moment: the towers print upward into the cloth while the text settles. Farther down, program rules draw across and the portraits open from the center as they scroll into view. Roles unfold when selected.
+
+All of it is CSS. Text below the opening is never hidden by an animation, and visitors who ask for reduced motion see the finished page. Browsers without scroll-driven animation also show the finished page. Avoid loops, parallax, and entrances on every section.
 
 ## Copy
 
